@@ -1,0 +1,2746 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <title>Клан PvPchMine | Официальный сайт</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="https://img.icons8.com/color/96/000000/controller.png">
+    <style>
+        /* Мобильные исправления */
+        @media (max-width: 768px) {
+            /* Улучшенная навигация для мобильных */
+            .main-nav ul {
+                flex-direction: row;
+                flex-wrap: nowrap;
+                overflow-x: auto;
+                overflow-y: hidden;
+                -webkit-overflow-scrolling: touch;
+                padding: 10px 5px;
+                scrollbar-width: none;
+                -ms-overflow-style: none;
+            }
+            
+            .main-nav ul::-webkit-scrollbar {
+                display: none;
+            }
+            
+            .main-nav li {
+                flex: 0 0 auto;
+                min-width: 130px;
+                margin: 0 3px;
+            }
+            
+            .nav-link {
+                padding: 12px 15px;
+                font-size: 0.9rem;
+                white-space: nowrap;
+                flex-direction: column;
+                text-align: center;
+                gap: 5px;
+            }
+            
+            .nav-link i {
+                font-size: 1.2rem;
+                margin-bottom: 3px;
+            }
+            
+            /* Улучшенные карточки донатов */
+            .donate-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            
+            .donate-card {
+                min-height: auto;
+                padding: 20px 15px;
+                margin: 0 auto;
+                max-width: 100%;
+            }
+            
+            .rank-features {
+                min-height: auto;
+                margin-bottom: 20px;
+            }
+            
+            .rank-features span {
+                font-size: 0.9rem;
+                margin-bottom: 8px;
+            }
+            
+            .rank-title {
+                font-size: 1.6rem;
+            }
+            
+            .rank-price {
+                font-size: 1.3rem;
+                margin-bottom: 15px;
+            }
+            
+            .store-banner {
+                flex-direction: column;
+                text-align: center;
+                padding: 20px 15px;
+                gap: 15px;
+            }
+            
+            .store-icon {
+                width: 60px;
+                height: 60px;
+                font-size: 2rem;
+            }
+            
+            .store-content h3 {
+                font-size: 1.4rem;
+            }
+            
+            .btn-store, .btn-donate-large {
+                padding: 12px 20px;
+                font-size: 1rem;
+                width: 100%;
+                justify-content: center;
+            }
+            
+            /* Горизонтальный скролл для модерации */
+            .moderation-container {
+                display: flex;
+                overflow-x: auto;
+                overflow-y: hidden;
+                -webkit-overflow-scrolling: touch;
+                padding: 10px 0;
+                gap: 15px;
+                scrollbar-width: none;
+                -ms-overflow-style: none;
+            }
+            
+            .moderation-container::-webkit-scrollbar {
+                display: none;
+            }
+            
+            .moder-card {
+                flex: 0 0 auto;
+                width: 220px;
+                min-width: 220px;
+            }
+            
+            /* Улучшенные правила */
+            .rules-section {
+                padding: 15px;
+            }
+            
+            .rules-section-header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 10px;
+            }
+            
+            .rule-item {
+                flex-direction: column;
+                gap: 15px;
+                padding: 15px;
+            }
+            
+            /* Улучшенные участники */
+            .members-container {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            
+            /* Модальные окна */
+            .modal-content {
+                width: 95%;
+                margin: 10% auto;
+                max-height: 90vh;
+                overflow-y: auto;
+            }
+            
+            .modal-body {
+                padding: 20px;
+                max-height: 60vh;
+            }
+            
+            /* Общие улучшения */
+            .logo-title {
+                font-size: 2.8rem;
+                letter-spacing: 3px;
+            }
+            
+            .off-text {
+                font-size: 1.2rem;
+            }
+            
+            .section-header h2 {
+                font-size: 1.8rem;
+            }
+            
+            .container {
+                padding: 10px;
+            }
+            
+            .content {
+                padding: 15px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .logo-title {
+                font-size: 2.2rem;
+            }
+            
+            .nav-link {
+                padding: 10px 8px;
+                font-size: 0.8rem;
+                min-width: 100px;
+            }
+            
+            .donate-card {
+                padding: 15px 12px;
+            }
+            
+            .rank-title {
+                font-size: 1.4rem;
+            }
+            
+            .rank-price {
+                font-size: 1.2rem;
+            }
+            
+            .section-header h2 {
+                font-size: 1.5rem;
+            }
+            
+            .main-header {
+                padding: 15px;
+            }
+            
+            .footer-content {
+                flex-direction: column;
+                text-align: center;
+                gap: 15px;
+            }
+            
+            .pulse-dots {
+                gap: 5px;
+            }
+            
+            .dot {
+                width: 8px;
+                height: 8px;
+            }
+        }
+        
+        /* Адаптация для планшетов */
+        @media (min-width: 769px) and (max-width: 1024px) {
+            .donate-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 20px;
+            }
+            
+            .donate-card {
+                min-height: 400px;
+            }
+            
+            .members-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .moderation-container {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+        
+        /* Улучшенные кнопки для мобильных */
+        .btn-donate, .btn-info, .btn-store {
+            touch-action: manipulation;
+            min-height: 44px;
+            min-width: 44px;
+        }
+        
+        /* Улучшенная читаемость текста на мобильных */
+        body {
+            -webkit-text-size-adjust: 100%;
+            -moz-text-size-adjust: 100%;
+            -ms-text-size-adjust: 100%;
+            text-size-adjust: 100%;
+        }
+        
+        /* Улучшенные интерактивные элементы */
+        button, a {
+            cursor: pointer;
+        }
+        
+        /* Предотвращение выделения при быстром нажатии */
+        * {
+            -webkit-tap-highlight-color: transparent;
+        }
+        
+        /* Улучшенные скроллбары для мобильных */
+        .modal-body, .rules-full-container {
+            -webkit-overflow-scrolling: touch;
+        }
+    </style>
+</head>
+<body>
+    <!-- Анимированный фон с левитирующими блоками -->
+    <div class="floating-bg">
+        <div class="cube"></div>
+        <div class="cube"></div>
+        <div class="cube"></div>
+        <div class="cube"></div>
+        <div class="cube"></div>
+        <div class="cube"></div>
+    </div>
+
+    <!-- Главный контейнер -->
+    <div class="container">
+        <!-- Заголовок -->
+        <header class="main-header">
+            <div class="logo-container">
+                <h1 class="logo-title" id="mainTitle">PVPCHMINE</h1>
+                <div class="logo-subtitle">
+                    <span class="off-text">OFFICIAL</span>
+                    <div class="pulse-dots">
+                        <span class="dot" style="background-color: #ff00ff;"></span>
+                        <span class="dot" style="background-color: #ffff00;"></span>
+                        <span class="dot" style="background-color: #00ffff;"></span>
+                    </div>
+                </div>
+                <div class="server-status">
+                    <span class="status-indicator"></span>
+                    <span class="status-text">IP: В РАЗРАБОТКЕ</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Навигация -->
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#description" class="nav-link active" data-section="description"><i class="fas fa-home"></i> Описание</a></li>
+                <li><a href="#donates" class="nav-link" data-section="donates"><i class="fas fa-crown"></i> Донаты</a></li>
+                <li><a href="#rules" class="nav-link" data-section="rules"><i class="fas fa-scroll"></i> Правила</a></li>
+                <li><a href="#members" class="nav-link" data-section="members"><i class="fas fa-users"></i> Состав</a></li>
+                <li><a href="#moderation" class="nav-link" data-section="moderation"><i class="fas fa-user-shield"></i> Модерация</a></li>
+                <li><a href="https://pvpchmine.easydonate.ru/" target="_blank" class="nav-link donate-nav-link"><i class="fas fa-shopping-cart"></i> Магазин</a></li>
+            </ul>
+        </nav>
+
+        <!-- Основное содержимое -->
+        <main class="content">
+            <!-- Раздел: Описание -->
+            <section id="description" class="content-section active">
+                <div class="section-header">
+                    <h2><i class="fas fa-info-circle"></i> О Клане PvPch и о сервере PvPchMine</h2>
+                    <div class="section-ornament"></div>
+                </div>
+                <div class="description-content">
+                    <div class="desc-card animated-card">
+                        <div class="desc-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <h3>Добро пожаловать на официальный сайт клана PvPch</h3>
+                        <p>Мы объединяем лучших игроков, стремящихся к победе и совершенству в игре на сервере Gamepe.ru. Наша история началась в 2014 году, и с тех пор мы создаем сильнейшее игровое сообщество.</p>
+                        <button class="btn-info" data-modal="historyModal">История клана <i class="fas fa-arrow-right"></i></button>
+                    </div>
+                    <div class="desc-card animated-card">
+                        <div class="desc-icon">
+                            <i class="fas fa-server"></i>
+                        </div>
+                        <h3>Наш сервер</h3>
+                        <p>Мы ведём разработку собственного сервера PvPch. Вся актуальная информация находится у главы клана или модерации.</p>
+                        <div class="server-features">
+                            <span class="feature-tag">PvP</span>
+                            <span class="feature-tag">Кланы</span>
+                            <span class="feature-tag">Экономика</span>
+                            <span class="feature-tag">События</span>
+                        </div>
+                    </div>
+                    <div class="desc-card animated-card">
+                        <div class="desc-icon">
+                            <i class="fas fa-bullseye"></i>
+                        </div>
+                        <h3>Наши цели</h3>
+                        <p>Создание самого мощного и дружного игрового сообщества, где каждый участник может развиваться, побеждать и получать удовольствие от игры вместе с единомышленниками.</p>
+                        <div class="stats">
+                            <div class="stat">
+                                <span class="stat-number">11</span>
+                                <span class="stat-label">лет истории</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">300</span>
+                                <span class="stat-label">участников</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">Топ-5</span>
+                                <span class="stat-label">позиция</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+            </section>
+
+            <!-- Раздел: Донаты -->
+            <section id="donates" class="content-section">
+                <div class="section-header">
+                    <h2><i class="fas fa-gem"></i> Система Донатов и Рангов</h2>
+                    <div class="section-ornament"></div>
+                </div>
+                <p class="section-subtitle">Каждый ранг открывает новые возможности и команды на сервере. Наведите на ранг для информации, нажмите для просмотра доступных команд.</p>
+                
+                <!-- Кнопка магазина -->
+                <div class="store-banner">
+                    <div class="store-icon">
+                        <i class="fas fa-store"></i>
+                    </div>
+                    <div class="store-content">
+                        <h3>Официальный магазин донатов</h3>
+                        <p>Приобретайте привилегии, ранги и другие товары в нашем магазине</p>
+                        <a href="https://pvpchmine.easydonate.ru/" target="_blank" class="btn-store">
+                            <i class="fas fa-external-link-alt"></i> Перейти в магазин
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Первая строка рангов -->
+                <div class="donate-grid">
+                    <!-- Игрок -->
+                    <div class="donate-card" data-rank="player" data-link="https://pvpchmine.easydonate.ru/">
+                        <div class="rank-color" style="background-color: #808080;"></div>
+                        <div class="rank-icon">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h3 class="rank-title">Игрок</h3>
+                        <div class="rank-price">Базовый доступ</div>
+                        <div class="rank-features">
+                            <span><i class="fas fa-check"></i> Доступ к чату</span>
+                            <span><i class="fas fa-check"></i> Базовая информация</span>
+                        </div>
+                        <button class="btn-donate open-commands" data-rank="player">Команды (3)</button>
+                        <div class="rank-hover-info">
+                            <h4>Описание ранга</h4>
+                            <p>Стандартный участник сервера с базовыми возможностями. Начальная ступень в иерархии клана.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Крестьянин -->
+                    <div class="donate-card" data-rank="peasant" data-link="https://pvpchmine.easydonate.ru/">
+                        <div class="rank-color" style="background-color: #32CD32;"></div>
+                        <div class="rank-icon">
+                            <i class="fas fa-seedling"></i>
+                        </div>
+                        <h3 class="rank-title">Крестьянин</h3>
+                        <div class="rank-price">В разработке / мес</div>
+                        <div class="rank-features">
+                            <span><i class="fas fa-check"></i> Цветной ник</span>
+                            <span><i class="fas fa-check"></i> Доступ к /home</span>
+                            <span><i class="fas fa-check"></i> Приват 3 региона</span>
+                        </div>
+                        <button class="btn-donate open-commands" data-rank="peasant">Команды (5)</button>
+                        <div class="rank-hover-info">
+                            <h4>Описание ранга</h4>
+                            <p>Первый донат-ранг, открывающий дополнительные возможности для комфортной игры.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Воин -->
+                    <div class="donate-card" data-rank="warrior" data-link="https://pvpchmine.easydonate.ru/">
+                        <div class="rank-color" style="background-color: #FFD700;"></div>
+                        <div class="rank-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3 class="rank-title">Воин</h3>
+                        <div class="rank-price">В разработке / мес</div>
+                        <div class="rank-features">
+                            <span><i class="fas fa-check"></i> Доступ к /tpa</span>
+                            <span><i class="fas fa-check"></i> Приват 5 регионов</span>
+                            <span><i class="fas fa-check"></i> Набор воина</span>
+                        </div>
+                        <button class="btn-donate open-commands" data-rank="warrior">Команды (8)</button>
+                        <div class="rank-hover-info">
+                            <h4>Описание ранга</h4>
+                            <p>Ранг для активных игроков, участвующих в PvP и защите территорий клана.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Странник -->
+                    <div class="donate-card" data-rank="wanderer" data-link="https://pvpchmine.easydonate.ru/">
+                        <div class="rank-color" style="background-color: #9370DB;"></div>
+                        <div class="rank-icon">
+                            <i class="fas fa-hiking"></i>
+                        </div>
+                        <h3 class="rank-title">Странник</h3>
+                        <div class="rank-price">В разработке / мес</div>
+                        <div class="rank-features">
+                            <span><i class="fas fa-check"></i> Доступ к /warp</span>
+                            <span><i class="fas fa-check"></i> Приват 8 регионов</span>
+                            <span><i class="fas fa-check"></i> Цветной чат</span>
+                        </div>
+                        <button class="btn-donate open-commands" data-rank="wanderer">Команды (12)</button>
+                        <div class="rank-hover-info">
+                            <h4>Описание ранга</h4>
+                            <p>Опытный путешественник, исследующий мир и имеющий расширенные возможности для перемещений.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Вторая строка рангов -->
+                <div class="donate-grid">
+                    <!-- Исследователь -->
+                    <div class="donate-card" data-rank="explorer" data-link="https://pvpchmine.easydonate.ru/">
+                        <div class="rank-color" style="background-color: #1E90FF;"></div>
+                        <div class="rank-icon">
+                            <i class="fas fa-binoculars"></i>
+                        </div>
+                        <h3 class="rank-title">Исследователь</h3>
+                        <div class="rank-price">В разработке / мес</div>
+                        <div class="rank-features">
+                            <span><i class="fas fa-check"></i> Доступ к /fly</span>
+                            <span><i class="fas fa-check"></i> Приват 12 регионов</span>
+                            <span><i class="fas fa-check"></i> Набор исследователя</span>
+                        </div>
+                        <button class="btn-donate open-commands" data-rank="explorer">Команды (15)</button>
+                        <div class="rank-hover-info">
+                            <h4>Описание ранга</h4>
+                            <p>Искатель приключений, способный летать и исследовать мир с высоты птичьего полета.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Барон -->
+                    <div class="donate-card" data-rank="baron" data-link="https://pvpchmine.easydonate.ru/">
+                        <div class="rank-color" style="background-color: #FF8C00;"></div>
+                        <div class="rank-icon">
+                            <i class="fas fa-landmark"></i>
+                        </div>
+                        <h3 class="rank-title">Барон</h3>
+                        <div class="rank-price">В разработке / мес</div>
+                        <div class="rank-features">
+                            <span><i class="fas fa-check"></i> Доступ к /ec</span>
+                            <span><i class="fas fa-check"></i> Приват 20 регионов</span>
+                            <span><i class="fas fa-check"></i> Префикс в чате</span>
+                        </div>
+                        <button class="btn-donate open-commands" data-rank="baron">Команды (18)</button>
+                        <div class="rank-hover-info">
+                            <h4>Описание ранга</h4>
+                            <p>Знатный член клана с правом управления личными владениями и расширенным доступом к командам.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Князь -->
+                    <div class="donate-card" data-rank="prince" data-link="https://pvpchmine.easydonate.ru/">
+                        <div class="rank-color" style="background-color: #DC143C;"></div>
+                        <div class="rank-icon">
+                            <i class="fas fa-crown"></i>
+                        </div>
+                        <h3 class="rank-title">Князь</h3>
+                        <div class="rank-price">В разработке / мес</div>
+                        <div class="rank-features">
+                            <span><i class="fas fa-check"></i> Доступ к /repair</span>
+                            <span><i class="fas fa-check"></i> Приват 30 регионов</span>
+                            <span><i class="fas fa-check"></i> Золотой префикс</span>
+                        </div>
+                        <button class="btn-donate open-commands" data-rank="prince">Команды (22)</button>
+                        <div class="rank-hover-info">
+                            <h4>Описание ранга</h4>
+                            <p>Высокопоставленный член клана, приближенный к правящей элите, с почти полным доступом к командам сервера.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Император -->
+                    <div class="donate-card" data-rank="emperor" data-link="https://pvpchmine.easydonate.ru/">
+                        <div class="rank-color" style="background-color: #FF4500;"></div>
+                        <div class="rank-icon">
+                            <i class="fas fa-chess-king"></i>
+                        </div>
+                        <h3 class="rank-title">Император</h3>
+                        <div class="rank-price">В разработке / мес</div>
+                        <div class="rank-features">
+                            <span><i class="fas fa-check"></i> Доступ к /vanish</span>
+                            <span><i class="fas fa-check"></i> Приват 50 регионов</span>
+                            <span><i class="fas fa-check"></i> Алмазный набор</span>
+                        </div>
+                        <button class="btn-donate open-commands" data-rank="emperor">Команды (25)</button>
+                        <div class="rank-hover-info">
+                            <h4>Описание ранга</h4>
+                            <p>Верховный правитель с максимальными возможностями на сервере, исключая административные функции.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Третья строка рангов -->
+                <div class="donate-grid">
+                    <!-- Кароль -->
+                    <div class="donate-card" data-rank="karol" data-link="https://pvpchmine.easydonate.ru/">
+                        <div class="rank-color" style="background-color: #1E90FF;"></div>
+                        <div class="rank-icon">
+                            <i class="fas fa-chess-queen"></i>
+                        </div>
+                        <h3 class="rank-title">Кароль</h3>
+                        <div class="rank-price">В разработке / мес</div>
+                        <div class="rank-features">
+                            <span><i class="fas fa-check"></i> Доступ к /god</span>
+                            <span><i class="fas fa-check"></i> Приват 60 регионов</span>
+                            <span><i class="fas fa-check"></i> Небесный набор</span>
+                        </div>
+                        <button class="btn-donate open-commands" data-rank="karol">Команды (28)</button>
+                        <div class="rank-hover-info">
+                            <h4>Описание ранга</h4>
+                            <p>Королевский ранг с исключительными привилегиями и почти административными возможностями.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Повелитель -->
+                    <div class="donate-card" data-rank="overlord" data-link="https://pvpchmine.easydonate.ru/">
+                        <div class="rank-color" style="background-color: #FF69B4;"></div>
+                        <div class="rank-icon">
+                            <i class="fas fa-dragon"></i>
+                        </div>
+                        <h3 class="rank-title">Повелитель</h3>
+                        <div class="rank-price">В разработке / мес</div>
+                        <div class="rank-features">
+                            <span><i class="fas fa-check"></i> Доступ ко всем командам</span>
+                            <span><i class="fas fa-check"></i> Приват 100 регионов</span>
+                            <span><i class="fas fa-check"></i> Легендарный набор</span>
+                        </div>
+                        <button class="btn-donate open-commands" data-rank="overlord">Команды (35)</button>
+                        <div class="rank-hover-info">
+                            <h4>Описание ранга</h4>
+                            <p>Высший донат-ранг с абсолютными привилегиями на сервере и эксклюзивными возможностями.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Баннер магазина внизу -->
+                <div class="store-bottom-banner">
+                    <div class="banner-content">
+                        <h3><i class="fas fa-gift"></i> Специальные предложения в магазине!</h3>
+                        <p>Наборы, бустеры, ключи и эксклюзивные товары только в нашем магазине</p>
+                        <a href="https://pvpchmine.easydonate.ru/" target="_blank" class="btn-donate-large">
+                            <i class="fas fa-shopping-cart"></i> Открыть магазин EasyDonate
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Раздел: Правила -->
+            <section id="rules" class="content-section">
+                <div class="section-header">
+                    <h2><i class="fas fa-book"></i> Правила Сервера PvPch</h2>
+                    <div class="section-ornament"></div>
+                </div>
+                
+                <div class="rules-full-container">
+                    <!-- Раздел 1 -->
+                    <div class="rules-section">
+                        <div class="rules-section-header">
+                            <h3><span class="rule-section-number">1.</span> Общие положения</h3>
+                            <div class="rule-section-id">Раздел ID: <span class="rule-id-code">RULES-01</span></div>
+                        </div>
+                        <div class="rules-list">
+                            <div class="rule-item">
+                                <div class="rule-id">1.1</div>
+                                <div class="rule-content">
+                                    <p>Игрок, заходя на сервер, автоматически соглашается со всеми правилами.</p>
+                                    <div class="rule-reference">
+                                        <span class="ref-label">ID нарушения:</span>
+                                        <code class="ref-code">1.1</code>
+                                        <span class="ref-example">Пример: Игрок зашел на сервер → автоматическое согласие</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="rule-item">
+                                <div class="rule-id">1.2</div>
+                                <div class="rule-content">
+                                    <p>Незнание правил не освобождает от ответственности.</p>
+                                    <div class="rule-reference">
+                                        <span class="ref-label">ID нарушения:</span>
+                                        <code class="ref-code">1.2</code>
+                                        <span class="ref-example">Пример: "Я не знал правила" → не является оправданием</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="rule-item">
+                                <div class="rule-id">1.3</div>
+                                <div class="rule-content">
+                                    <p>Администрация имеет полное право на применение мер наказания без предупреждения.</p>
+                                    <div class="rule-reference">
+                                        <span class="ref-label">ID нарушения:</span>
+                                        <code class="ref-code">1.3</code>
+                                        <span class="ref-example">Пример: Бан читера без предупреждения</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="rule-item">
+                                <div class="rule-id">1.4</div>
+                                <div class="rule-content">
+                                    <p>Решение администрации является окончательным и не подлежит обжалованию.</p>
+                                    <div class="rule-reference">
+                                        <span class="ref-label">ID нарушения:</span>
+                                        <code class="ref-code">1.4</code>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="rule-item">
+                                <div class="rule-id">1.5</div>
+                                <div class="rule-content">
+                                    <p>Администрация не обязана объяснять причины наказания.</p>
+                                    <div class="rule-reference">
+                                        <span class="ref-label">ID нарушения:</span>
+                                        <code class="ref-code">1.5</code>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="rule-item">
+                                <div class="rule-id">1.6</div>
+                                <div class="rule-content">
+                                    <p>Игрок несёт полную ответственность за безопасность своего аккаунта.</p>
+                                    <div class="rule-reference">
+                                        <span class="ref-label">ID нарушения:</span>
+                                        <code class="ref-code">1.6</code>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="rule-item">
+                                <div class="rule-id">1.7</div>
+                                <div class="rule-content">
+                                    <p>Запрещено выдавать себя за администратора или представителя проекта.</p>
+                                    <div class="rule-reference">
+                                        <span class="ref-label">ID нарушения:</span>
+                                        <code class="ref-code">1.7</code>
+                                        <span class="punishment">Наказание: Бан на 30 дней</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Раздел 2 -->
+                    <div class="rules-section">
+                        <div class="rules-section-header">
+                            <h3><span class="rule-section-number">2.</span> Игровой процесс</h3>
+                            <div class="rule-section-id">Раздел ID: <span class="rule-id-code">RULES-02</span></div>
+                        </div>
+                        <div class="rules-list">
+                            <div class="rule-item">
+                                <div class="rule-id">2.1</div>
+                                <div class="rule-content">
+                                    <p>Разрешено использовать все игровые механики, если они не нарушают стабильность сервера.</p>
+                                    <div class="rule-reference">
+                                        <span class="ref-label">ID нарушения:</span>
+                                        <code class="ref-code">2.1</code>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="rule-item">
+                                <div class="rule-id">2.3</div>
+                                <div class="rule-content">
+                                    <p>Разрешено создание кланов, союзов.</p>
+                                    <div class="rule-reference">
+                                        <span class="ref-label">ID нарушения:</span>
+                                        <code class="ref-code">2.3</code>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="rule-item">
+                                <div class="rule-id">2.4</div>
+                                <div class="rule-content">
+                                    <p>Администрация не вмешивается в игровые конфликты, если не нарушены основные правила.</p>
+                                    <div class="rule-reference">
+                                        <span class="ref-label">ID нарушения:</span>
+                                        <code class="ref-code">2.4</code>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="rule-item">
+                                <div class="rule-id">2.5</div>
+                                <div class="rule-content">
+                                    <p>Запрещено умышленно перегружать сервер (лаг-машины, чрезмерные редстоун-схемы и т.п.).</p>
+                                    <div class="rule-reference">
+                                        <span class="ref-label">ID нарушения:</span>
+                                        <code class="ref-code">2.5</code>
+                                        <span class="punishment">🔸 Наказание: Предупреждение → Бан на 7 дней</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="rule-item">
+                                <div class="rule-id">2.6</div>
+                                <div class="rule-content">
+                                    <p>Запрещено использовать дыры или недоработки плагинов для получения преимущества.</p>
+                                    <div class="rule-reference">
+                                        <span class="ref-label">ID нарушения:</span>
+                                        <code class="ref-code">2.6</code>
+                                        <span class="punishment">🔸 Наказание: Бан на 3 дня до 14 дней</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Раздел 3 -->
+                    <div class="rules-section">
+                        <div class="rules-section-header">
+                            <h3><span class="rule-section-number">3.</span> Клиенты и модификации</h3>
+                            <div class="rule-section-id">Раздел ID: <span class="rule-id-code">RULES-03</span></div>
+                        </div>
+                        <div class="rules-list">
+                            <div class="rule-item highlighted-rule">
+                                <div class="rule-id">3.1</div>
+                                <div class="rule-content">
+                                    <p>Запрещены любые модификации, дающие преимущество (читы, x-ray, макросы, автокликеры, ESP и т.п.).</p>
+                                    <div class="rule-reference">
+                                        <span class="ref-label">ID нарушения:</span>
+                                        <code class="ref-code highlight-code">3.1</code>
+                                        <span class="ref-example">Пример: Читер пойман на x-ray → Бан по причине 3.1</span>
+                                        <span class="punishment">🔸 Наказание: Бан от 1 часа до 7 дней</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="rule-item">
+                                <div class="rule-id">3.2</div>
+                                <div class="rule-content">
+                                    <p>Запрещено использование сторонних клиентов (LiquidBounce, Sigma, Aristois и др.).</p>
+                                    <div class="rule-reference">
+                                        <span class="ref-label">ID нарушения:</span>
+                                        <code class="ref-code">3.2</code>
+                                        <span class="punishment">🔸 Наказание: Бан на 20 дней</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="rule-item">
+                                <div class="rule-id">3.3</div>
+                                <div class="rule-content">
+                                    <p>Разрешены только визуальные моды, не влияющие на баланс (оптимизация, шейдеры, миникарта без игроков).</p>
+                                    <div class="rule-reference">
+                                        <span class="ref-label">ID нарушения:</span>
+                                        <code class="ref-code">3.3</code>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="rule-item">
+                                <div class="rule-id">3.4</div>
+                                <div class="rule-content">
+                                    <p>Попытка скрыть использование запрещённых модов или подменить файлы клиента.</p>
+                                    <div class="rule-reference">
+                                        <span class="ref-label">ID нарушения:</span>
+                                        <code class="ref-code">3.4</code>
+                                        <span class="punishment">🔸 Наказание: Бан на 30 дней</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Раздел 4 -->
+                    <div class="rules-section">
+                        <div class="rules-section-header">
+                            <h3><span class="rule-section-number">4.</span> Баги и эксплойты</h3>
+                            <div class="rule-section-id">Раздел ID: <span class="rule-id-code">RULES-04</span></div>
+                        </div>
+                        <div class="rules-list">
+                            <div class="rule-item">
+                                <div class="rule-id">4.1</div>
+                                <div class="rule-content">
+                                    <p>Запрещено использование дюпов, эксплойтов, багов инвентаря и гличей блоков.</p>
+                                    <div class="rule-reference">
+                                        <span class="ref-label">ID нарушения:</span>
+                                        <code class="ref-code">4.1</code>
+                                        <span class="punishment">🔸 Наказание: Бан на 30 дней + удаление ресурсов</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="rule-item">
+                                <div class="rule-id">4.2</div>
+                                <div class="rule-content">
+                                    <p>Запрещено создание лаг-машин, автогенераторов, устройств для перегрузки сервера.</p>
+                                    <div class="rule-reference">
+                                        <span class="ref-label">ID нарушения:</span>
+                                        <code class="ref-code">4.2</code>
+                                        <span class="punishment">🔸 Наказание: Бан на 14 дней</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="rule-item">
+                                <div class="rule-id">4.3</div>
+                                <div class="rule-content">
+                                    <p>Обнаружив баг — игрок обязан сообщить администрации.</p>
+                                    <div class="rule-reference">
+                                        <span class="ref-label">ID награды:</span>
+                                        <code class="ref-code reward">4.3</code>
+                                        <span class="reward-text">🔸 Награда: бонус от администрации (зависит от админа)</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Раздел 5 -->
+                    <div class="rules-section">
+                        <div class="rules-section-header">
+                            <h3><span class="rule-section-number">5.</span> Общение в чате</h3>
+                            <div class="rule-section-id">Раздел ID: <span class="rule-id-code">RULES-05</span></div>
+                        </div>
+                        <div class="rules-list">
+                            <div class="rule-item">
+                                <div class="rule-id">5.1</div>
+                                <div class="rule-content">
+                                    <p>Запрещены оскорбления, угрозы, дискриминация и травля.</p>
+                                    <div class="rule-reference">
+                                        <span class="ref-label">ID нарушения:</span>
+                                        <code class="ref-code">5.1</code>
+                                        <span class="punishment">🔸 Наказание: Мут от 1 часа до 24 часов</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="rule-item">
+                                <div class="rule-id">5.2</div>
+                                <div class="rule-content">
+                                    <p>Запрещён спам, флуд и чрезмерный капс.</p>
+                                    <div class="rule-reference">
+                                        <span class="ref-label">ID нарушения:</span>
+                                        <code class="ref-code">5.2</code>
+                                        <span class="punishment">🔸 Наказание: Мут от 30 минут до 2 часов</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="rule-item">
+                                <div class="rule-id">5.3</div>
+                                <div class="rule-content">
+                                    <p>Запрещена реклама других серверов, проектов и сайтов.</p>
+                                    <div class="rule-reference">
+                                        <span class="ref-label">ID нарушения:</span>
+                                        <code class="ref-code">5.3</code>
+                                        <span class="punishment">🔸 Наказание: Бан на 14–30 дней</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="rule-item">
+                                <div class="rule-id">5.5</div>
+                                <div class="rule-content">
+                                    <p>Запрещено имитировать ники администрации или вводить игроков в заблуждение.</p>
+                                    <div class="rule-reference">
+                                        <span class="ref-label">ID нарушения:</span>
+                                        <code class="ref-code">5.5</code>
+                                        <span class="punishment">🔸 Наказание: Бан на 1 день</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="rule-item">
+                                <div class="rule-id">5.6</div>
+                                <div class="rule-content">
+                                    <p>Запрещено обсуждать наказания и действия модераторов в общем чате.</p>
+                                    <div class="rule-reference">
+                                        <span class="ref-label">ID нарушения:</span>
+                                        <code class="ref-code">5.6</code>
+                                        <span class="punishment">🔸 Наказание: Мут на 1 час</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="rule-item">
+                                <div class="rule-id">5.7</div>
+                                <div class="rule-content">
+                                    <p>Запрещено распространять личную информацию игроков без их согласия.</p>
+                                    <div class="rule-reference">
+                                        <span class="ref-label">ID нарушения:</span>
+                                        <code class="ref-code">5.7</code>
+                                        <span class="punishment">🔸 Наказание: Бан на 14 дней</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Раздел 6 -->
+                    <div class="rules-section">
+                        <div class="rules-section-header">
+                            <h3><span class="rule-section-number">6.</span> Взаимодействие с администрацией</h3>
+                            <div class="rule-section-id">Раздел ID: <span class="rule-id-code">RULES-06</span></div>
+                        </div>
+                        <div class="rules-list">
+                            <div class="rule-item">
+                                <div class="rule-id">6.1</div>
+                                <div class="rule-content">
+                                    <p>Оскорбление администрации — недопустимо.</p>
+                                    <div class="rule-reference">
+                                        <span class="ref-label">ID нарушения:</span>
+                                        <code class="ref-code">6.1</code>
+                                        <span class="punishment">🔸 Наказание: Бан на 14 дней</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="rule-item">
+                                <div class="rule-id">6.2</div>
+                                <div class="rule-content">
+                                    <p>Попытки обмана администрации или фальсификации доказательств запрещены.</p>
+                                    <div class="rule-reference">
+                                        <span class="ref-label">ID нарушения:</span>
+                                        <code class="ref-code">6.2</code>
+                                        <span class="punishment">🔸 Наказание: Бан на 7 дней</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="rule-item">
+                                <div class="rule-id">6.3</div>
+                                <div class="rule-content">
+                                    <p>Попытки подкупа, шантажа или давления на модераторов.</p>
+                                    <div class="rule-reference">
+                                        <span class="ref-label">ID нарушения:</span>
+                                        <code class="ref-code">6.3</code>
+                                        <span class="punishment">🔸 Наказание: Бан на 7 дней</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="rule-item">
+                                <div class="rule-id">6.4</div>
+                                <div class="rule-content">
+                                    <p>Администрация не обязана возвращать вещи, утраченные по вине игрока.</p>
+                                    <div class="rule-reference">
+                                        <span class="ref-label">ID примечания:</span>
+                                        <code class="ref-code">6.4</code>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="rule-item">
+                                <div class="rule-id">6.5</div>
+                                <div class="rule-content">
+                                    <p>Решения модераторов могут быть пересмотрены старшими администраторами, если доказано злоупотребление полномочиями.</p>
+                                    <div class="rule-reference">
+                                        <span class="ref-label">ID примечания:</span>
+                                        <code class="ref-code">6.5</code>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="rule-item">
+                                <div class="rule-id">6.6</div>
+                                <div class="rule-content">
+                                    <p>Модераторы могут выдавать наказание меньше, чем указано в правилах, но не больше.</p>
+                                    <div class="rule-reference">
+                                        <span class="ref-label">ID примечания:</span>
+                                        <code class="ref-code">6.6</code>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Раздел 7 -->
+                    <div class="rules-section">
+                        <div class="rules-section-header">
+                            <h3><span class="rule-section-number">7.</span> Безопасность сервера</h3>
+                            <div class="rule-section-id">Раздел ID: <span class="rule-id-code">RULES-07</span></div>
+                        </div>
+                        <div class="rules-list">
+                            <div class="rule-item">
+                                <div class="rule-id">7.1</div>
+                                <div class="rule-content">
+                                    <p>Попытка взлома сервера, сайта, базы данных или любого компонента проекта.</p>
+                                    <div class="rule-reference">
+                                        <span class="ref-label">ID нарушения:</span>
+                                        <code class="ref-code">7.1</code>
+                                        <span class="punishment">🔸 Наказание: Бан по IP и устройству</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="rule-item">
+                                <div class="rule-id">7.2</div>
+                                <div class="rule-content">
+                                    <p>Использование прокси, VPN или софтов для обхода банов.</p>
+                                    <div class="rule-reference">
+                                        <span class="ref-label">ID нарушения:</span>
+                                        <code class="ref-code">7.2</code>
+                                        <span class="punishment">🔸 Наказание: Бан на 15 дней</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="rule-item">
+                                <div class="rule-id">7.3</div>
+                                <div class="rule-content">
+                                    <p>Использование сторонних скриптов для автоматизации действий.</p>
+                                    <div class="rule-reference">
+                                        <span class="ref-label">ID нарушения:</span>
+                                        <code class="ref-code">7.3</code>
+                                        <span class="punishment">🔸 Наказание: Бан на 14 дней</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="rule-item">
+                                <div class="rule-id">7.4</div>
+                                <div class="rule-content">
+                                    <p>Попытка краша сервера или создания чрезмерных нагрузок.</p>
+                                    <div class="rule-reference">
+                                        <span class="ref-label">ID нарушения:</span>
+                                        <code class="ref-code">7.4</code>
+                                        <span class="punishment">🔸 Наказание: Перманентный бан по IP</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Раздел 8 -->
+                    <div class="rules-section">
+                        <div class="rules-section-header">
+                            <h3><span class="rule-section-number">8.</span> Система наказаний</h3>
+                            <div class="rule-section-id">Раздел ID: <span class="rule-id-code">RULES-08</span></div>
+                        </div>
+                        <div class="rules-list">
+                            <div class="rule-item">
+                                <div class="rule-id">8.1</div>
+                                <div class="rule-content">
+                                    <p>Наказания назначаются в зависимости от тяжести нарушения.</p>
+                                    <div class="rule-reference">
+                                        <span class="ref-label">ID примечания:</span>
+                                        <code class="ref-code">8.1</code>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="rule-item">
+                                <div class="rule-id">8.2</div>
+                                <div class="rule-content">
+                                    <p>В случае повторного нарушения срок наказания может быть увеличен в 2 раза.</p>
+                                    <div class="rule-reference">
+                                        <span class="ref-label">ID примечания:</span>
+                                        <code class="ref-code">8.2</code>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="rule-item">
+                                <div class="rule-id">8.3</div>
+                                <div class="rule-content">
+                                    <p>Попытка обхода наказания (вход с другого аккаунта) — бан по IP.</p>
+                                    <div class="rule-reference">
+                                        <span class="ref-label">ID нарушения:</span>
+                                        <code class="ref-code">8.3</code>
+                                        <span class="punishment">🔸 Наказание: Бан по IP</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="rule-item">
+                                <div class="rule-id">8.4</div>
+                                <div class="rule-content">
+                                    <p>Все наказания фиксируются в базе данных и не подлежат удалению.</p>
+                                    <div class="rule-reference">
+                                        <span class="ref-label">ID примечания:</span>
+                                        <code class="ref-code">8.4</code>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="rule-item">
+                                <div class="rule-id">8.5</div>
+                                <div class="rule-content">
+                                    <p>Администрация имеет право смягчить или усилить наказание при наличии оснований.</p>
+                                    <div class="rule-reference">
+                                        <span class="ref-label">ID примечания:</span>
+                                        <code class="ref-code">8.5</code>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="rule-item">
+                                <div class="rule-id">8.6</div>
+                                <div class="rule-content">
+                                    <p>Игрок может подать апелляцию в течение 48 часов после блокировки, если это разрешено сервером.</p>
+                                    <div class="rule-reference">
+                                        <span class="ref-label">ID примечания:</span>
+                                        <code class="ref-code">8.6</code>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Информация о системе ID -->
+                    <div class="rules-info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-info-circle"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Как использовать ID нарушений</h4>
+                            <p>При выдаче наказания модератор указывает ID нарушения (например: <code>3.1</code> для читерства). Это позволяет:</p>
+                            <ul>
+                                <li>Быстро находить правило в этом списке</li>
+                                <li>Понимать причину наказания</li>
+                                <li>Ссылаться на конкретный пункт правил</li>
+                                <li>Пример: "Игрок PlayerName получил бан на 3 дня по причине <code>3.1</code> (использование читов)"</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Раздел: Состав клана -->
+            <section id="members" class="content-section">
+                <div class="section-header">
+                    <h2><i class="fas fa-users"></i> Основной Состав Клана</h2>
+                    <div class="section-ornament"></div>
+                </div>
+                
+                <div class="members-container">
+                    <!-- MAKSSPRO -->
+                    <div class="member-card" data-member="maksspro">
+                        <div class="member-avatar">
+                            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Maksspro&backgroundColor=ff00ff" alt="MAKSSPRO">
+                            <div class="member-rank" style="background-color: #32CD32;">Глава</div>
+                        </div>
+                        <div class="member-info">
+                            <h3>MAKSSPRO</h3>
+                            <p class="member-role">Основатель и лидер клана</p>
+                            <p class="member-desc">Основатель и идейный вдохновитель клана PvPch. Управляет кланом с момента его основания в 2014 году.</p>
+                            <div class="member-stats">
+                                <span class="stat"><i class="fas fa-calendar-alt"></i> В клане с 2014</span>
+                                <span class="stat"><i class="fas fa-trophy"></i> 50+ побед</span>
+                            </div>
+                        </div>
+                        <button class="btn-info open-member-modal" data-member="maksspro">Профиль <i class="fas fa-external-link-alt"></i></button>
+                    </div>
+                    
+                    <!-- KARAKURT_ -->
+                    <div class="member-card" data-member="karakurt">
+                        <div class="member-avatar">
+                            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Karakurt&backgroundColor=ffd700" alt="KARAKURT_">
+                            <div class="member-rank" style="background-color: #FF8C00;">Гл.помощник</div>
+                        </div>
+                        <div class="member-info">
+                            <h3>KARAKURT_</h3>
+                            <p class="member-role">Главный помощник</p>
+                            <p class="member-desc">Правая рука главы клана, отвечает за внешние связи и переговоры с другими кланами.</p>
+                            <div class="member-stats">
+                                <span class="stat"><i class="fas fa-handshake"></i> 20+ договоров</span>
+                                <span class="stat"><i class="fas fa-comments"></i> Переводчик</span>
+                            </div>
+                        </div>
+                        <button class="btn-info open-member-modal" data-member="karakurt">Профиль <i class="fas fa-external-link-alt"></i></button>
+                    </div>
+                    
+                    <!-- qWertzxq -->
+                    <div class="member-card" data-member="qwertzxq">
+                        <div class="member-avatar">
+                            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Qwertzxq&backgroundColor=1e90ff" alt="qWertzxq">
+                            <div class="member-rank" style="background-color: #4169E1;">Заместитель</div>
+                        </div>
+                        <div class="member-info">
+                            <h3>qWertzxq</h3>
+                            <p class="member-role">Заместитель лидера</p>
+                            <p class="member-desc">Делает работу, если лидер будет занят. Отвечает за внутренние дела клана.</p>
+                            <div class="member-stats">
+                                <span class="stat"><i class="fas fa-cogs"></i> Организатор</span>
+                                <span class="stat"><i class="fas fa-user-plus"></i> Набор персонала</span>
+                            </div>
+                        </div>
+                        <button class="btn-info open-member-modal" data-member="qwertzxq">Профиль <i class="fas fa-external-link-alt"></i></button>
+                    </div>
+                    
+                    <!-- MORIARTY -->
+                    <div class="member-card" data-member="moriarty">
+                        <div class="member-avatar">
+                            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Moriarty&backgroundColor=9370db" alt="MORIARTY">
+                            <div class="member-rank" style="background-color: #DC143C;">Технический специалист</div>
+                        </div>
+                        <div class="member-info">
+                            <h3>MORIARTY</h3>
+                            <p class="member-role">Левая рука Главы</p>
+                            <p class="member-desc">Человек, который помогает по плагинам сервера и техническим вопросам.</p>
+                            <div class="member-stats">
+                                <span class="stat"><i class="fas fa-code"></i> Плагины</span>
+                                <span class="stat"><i class="fas fa-tools"></i> Техподдержка</span>
+                            </div>
+                        </div>
+                        <button class="btn-info open-member-modal" data-member="moriarty">Профиль <i class="fas fa-external-link-alt"></i></button>
+                    </div>
+                    
+                    <!-- MyX -->
+                    <div class="member-card" data-member="myx">
+                        <div class="member-avatar">
+                            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=MyX&backgroundColor=32cd32" alt="MyX">
+                            <div class="member-rank" style="background-color: #FFD700;">Гл.строитель</div>
+                        </div>
+                        <div class="member-info">
+                            <h3>MyX</h3>
+                            <p class="member-role">Главный Строитель</p>
+                            <p class="member-desc">Отвечает за строительство клановых сооружений, баз и оборонительных структур.</p>
+                            <div class="member-stats">
+                                <span class="stat"><i class="fas fa-landmark"></i> 10+ построек</span>
+                                <span class="stat"><i class="fas fa-fort-awesome"></i> Архитектор</span>
+                            </div>
+                        </div>
+                        <button class="btn-info open-member-modal" data-member="myx">Профиль <i class="fas fa-external-link-alt"></i></button>
+                    </div>
+                    
+                    <!-- kirilleazy -->
+                    <div class="member-card" data-member="kirilleazy">
+                        <div class="member-avatar">
+                            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Kirilleazy&backgroundColor=ff8c00" alt="kirilleazy">
+                            <div class="member-rank" style="background-color: #FF4500;">Активный участник</div>
+                        </div>
+                        <div class="member-info">
+                            <h3>kirilleazy</h3>
+                            <p class="member-role">Активный участник</p>
+                            <p class="member-desc">Помогает в различных вопросах клана. Универсальный помощник и активный участник мероприятий.</p>
+                            <div class="member-stats">
+                                <span class="stat"><i class="fas fa-hands-helping"></i> Помощь новичкам</span>
+                                <span class="stat"><i class="fas fa-gem"></i> Сбор ресурсов</span>
+                            </div>
+                        </div>
+                        <button class="btn-info open-member-modal" data-member="kirilleazy">Профиль <i class="fas fa-external-link-alt"></i></button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Раздел: Модерация -->
+            <section id="moderation" class="content-section">
+                <div class="section-header">
+                    <h2><i class="fas fa-user-shield"></i> Состав Модерации</h2>
+                    <div class="section-ornament"></div>
+                </div>
+                <p class="section-subtitle">Административный состав сервера, отвечающий за порядок и соблюдение правил</p>
+                
+                <div class="moderation-container">
+                    <!-- Глава -->
+                    <div class="moder-card" data-moder="maksspro">
+                        <div class="moder-avatar">
+                            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Maksspro&backgroundColor=ff00ff" alt="MAKSSPRO">
+                        </div>
+                        <div class="moder-info">
+                            <h3>MAKSSPRO</h3>
+                            <p class="moder-role">Глава</p>
+                            <div class="moder-status">
+                                <span class="status-dot online"></span>
+                                <span class="status-text">В сети</span>
+                            </div>
+                        </div>
+                        <div class="moder-empty-profile">
+                            <i class="fas fa-user-slash"></i>
+                            <p>Профиль пока пуст</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Гл.помощник -->
+                    <div class="moder-card" data-moder="karakurt">
+                        <div class="moder-avatar">
+                            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Karakurt2&backgroundColor=ff8c00" alt="KARAKURT_">
+                        </div>
+                        <div class="moder-info">
+                            <h3>KARAKURT_</h3>
+                            <p class="moder-role">Гл.помощник</p>
+                            <div class="moder-status">
+                                <span class="status-dot online"></span>
+                                <span class="status-text">В сети</span>
+                            </div>
+                        </div>
+                        <div class="moder-empty-profile">
+                            <i class="fas fa-user-slash"></i>
+                            <p>Профиль пока пуст</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Generally929299 -->
+                    <div class="moder-card" data-moder="generally">
+                        <div class="moder-avatar">
+                            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Generally&backgroundColor=9370db" alt="Generally929299">
+                        </div>
+                        <div class="moder-info">
+                            <h3>Generally929299</h3>
+                            <p class="moder-role">Гл.помощник</p>
+                            <div class="moder-status">
+                                <span class="status-dot idle"></span>
+                                <span class="status-text">Неактивен</span>
+                            </div>
+                        </div>
+                        <div class="moder-empty-profile">
+                            <i class="fas fa-user-slash"></i>
+                            <p>Профиль пока пуст</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Maxsovmaxsov -->
+                    <div class="moder-card" data-moder="maxsov">
+                        <div class="moder-avatar">
+                            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Maxsov&backgroundColor=1e90ff" alt="Maxsovmaxsov">
+                        </div>
+                        <div class="moder-info">
+                            <h3>Maxsovmaxsov</h3>
+                            <p class="moder-role">Гл.помощник</p>
+                            <div class="moder-status">
+                                <span class="status-dot online"></span>
+                                <span class="status-text">В сети</span>
+                            </div>
+                        </div>
+                        <div class="moder-empty-profile">
+                            <i class="fas fa-user-slash"></i>
+                            <p>Профиль пока пуст</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Goodtnt411(Kira_) -->
+                    <div class="moder-card" data-moder="goodtnt">
+                        <div class="moder-avatar">
+                            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Goodtnt&backgroundColor=32cd32" alt="Goodtnt411">
+                        </div>
+                        <div class="moder-info">
+                            <h3>Goodtnt411 (Kira_)</h3>
+                            <p class="moder-role">Гл.помощник</p>
+                            <div class="moder-status">
+                                <span class="status-dot online"></span>
+                                <span class="status-text">В сети</span>
+                            </div>
+                        </div>
+                        <div class="moder-empty-profile">
+                            <i class="fas fa-user-slash"></i>
+                            <p>Профиль пока пуст</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Klaysni -->
+                    <div class="moder-card" data-moder="klaysni">
+                        <div class="moder-avatar">
+                            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Klaysni&backgroundColor=dc143c" alt="Klaysni">
+                        </div>
+                        <div class="moder-info">
+                            <h3>Klaysni</h3>
+                            <p class="moder-role">Гл.помощник</p>
+                            <div class="moder-status">
+                                <span class="status-dot offline"></span>
+                                <span class="status-text">Не в сети</span>
+                            </div>
+                        </div>
+                        <div class="moder-empty-profile">
+                            <i class="fas fa-user-slash"></i>
+                            <p>Профиль пока пуст</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Directedcrown30 -->
+                    <div class="moder-card" data-moder="directed">
+                        <div class="moder-avatar">
+                            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Directed&backgroundColor=ff4500" alt="Directedcrown30">
+                        </div>
+                        <div class="moder-info">
+                            <h3>Directedcrown30</h3>
+                            <p class="moder-role">Гл.модер (зам)</p>
+                            <div class="moder-status">
+                                <span class="status-dot online"></span>
+                                <span class="status-text">В сети</span>
+                            </div>
+                        </div>
+                        <div class="moder-empty-profile">
+                            <i class="fas fa-user-slash"></i>
+                            <p>Профиль пока пуст</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Rtp017 -->
+                    <div class="moder-card" data-moder="rtp">
+                        <div class="moder-avatar">
+                            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Rtp017&backgroundColor=808080" alt="Rtp017">
+                        </div>
+                        <div class="moder-info">
+                            <h3>Rtp017</h3>
+                            <p class="moder-role">Гл.помощник</p>
+                            <div class="moder-status">
+                                <span class="status-dot idle"></span>
+                                <span class="status-text">Неактивен</span>
+                            </div>
+                            <div class="moder-note">
+                                <i class="fas fa-exclamation-triangle"></i>
+                                <span>Возможно удалим позже</span>
+                            </div>
+                        </div>
+                        <div class="moder-empty-profile">
+                            <i class="fas fa-user-slash"></i>
+                            <p>Профиль пока пуст</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Roma228pp0 -->
+                    <div class="moder-card" data-moder="roma">
+                        <div class="moder-avatar">
+                            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Roma228&backgroundColor=ffd700" alt="Roma228pp0">
+                        </div>
+                        <div class="moder-info">
+                            <h3>Roma228pp0</h3>
+                            <p class="moder-role">Ст.модер</p>
+                            <div class="moder-status">
+                                <span class="status-dot online"></span>
+                                <span class="status-text">В сети</span>
+                            </div>
+                        </div>
+                        <div class="moder-empty-profile">
+                            <i class="fas fa-user-slash"></i>
+                            <p>Профиль пока пуст</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Mr_admin -->
+                    <div class="moder-card" data-moder="mradmin">
+                        <div class="moder-avatar">
+                            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=MrAdmin&backgroundColor=4169e1" alt="Mr_admin">
+                        </div>
+                        <div class="moder-info">
+                            <h3>Mr_admin</h3>
+                            <p class="moder-role">Ст.модер</p>
+                            <div class="moder-status">
+                                <span class="status-dot online"></span>
+                                <span class="status-text">В сети</span>
+                            </div>
+                            <div class="moder-note">
+                                <i class="fas fa-pen"></i>
+                                <span>Изменяем статус</span>
+                            </div>
+                        </div>
+                        <div class="moder-empty-profile">
+                            <i class="fas fa-user-slash"></i>
+                            <p>Профиль пока пуст</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Футер -->
+        <footer class="main-footer">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="footer-logo-text">PVPCH</span>
+                    <span class="footer-subtext">OFFICIAL CLAN</span>
+                </div>
+                <div class="footer-info">
+                    <p>Клан PvPch © 2014-2024. Все права защищены.</p>
+                    <p>Сервер: Gamepe.ru | Статус: <span class="status-text">В разработке</span></p>
+                    <div class="footer-donate-link">
+                        <a href="https://pvpchmine.easydonate.ru/" target="_blank" class="footer-donate-btn">
+                            <i class="fas fa-shopping-cart"></i> Магазин донатов EasyDonate
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-link"><i class="fab fa-discord"></i></a>
+                    <a href="https://vk.com/clanpvpch" class="social-link"><i class="fab fa-vk"></i></a>
+                    <a href="https://t.me/+hMI6w5Da27RjYmMy" class="social-link"><i class="fab fa-telegram"></i></a>
+                    <a href="https://youtube.com/@maksspro?si=udjdwQEmSOfL2krZ" class="social-link"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Модальное окно команд -->
+    <div id="commandsModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modalTitle">Команды ранга: <span id="rankName">Игрок</span></h2>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="commands-list" id="commandsList">
+                    <!-- Команды будут загружены динамически -->
+                </div>
+                <div class="command-info" id="commandInfo">
+                    <h3><i class="fas fa-info-circle"></i> Информация о команде</h3>
+                    <p>Наведите на команду слева, чтобы увидеть подробную информацию о ее использовании.</p>
+                    <div class="info-details" id="infoDetails">
+                        <!-- Информация о команде будет отображаться здесь -->
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <a href="https://pvpchmine.easydonate.ru/" target="_blank" class="btn-donate">Приобрести этот ранг</a>
+                <button class="btn-close">Закрыть</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Модальное окно истории -->
+    <div id="historyModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>История клана PvPch</h2>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-date">2014</div>
+                        <div class="timeline-content">
+                            <h3>Основание клана</h3>
+                            <p>Клан был создан в 2014 году на сервере PlayMine. На то время клан был в топ 10 среди кланов.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">2015-2016</div>
+                        <div class="timeline-content">
+                            <h3>Рост популярности</h3>
+                            <p>Клан насчитывал около 200-300 человек и находился в топе на 1-5 местах списка топов.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">2018</div>
+                        <div class="timeline-content">
+                            <h3>Переход на Gamepe.ru</h3>
+                            <p>Клан перешел на сервер Gamepe.ru, где продолжил свое развитие и укрепление позиций.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">2020</div>
+                        <div class="timeline-content">
+                            <h3>Расширение состава</h3>
+                            <p>Сформировалась текущая структура управления кланом с четким распределением обязанностей.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">2024</div>
+                        <div class="timeline-content">
+                            <h3>Разработка собственного сервера</h3>
+                            <p>Начата разработка собственного сервера PvPch для полной независимости и кастомизации игрового процесса.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn-close">Закрыть</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Модальное окно правил -->
+    <div id="ruleModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="ruleModalTitle">Подробное описание правила</h2>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div id="ruleModalContent">
+                    <!-- Содержимое правила будет загружено динамически -->
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn-close">Закрыть</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Модальное окно участника -->
+    <div id="memberModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="memberModalTitle">Подробная информация об участнике</h2>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div id="memberModalContent">
+                    <!-- Содержимое будет загружено динамически -->
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn-close">Закрыть</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Скрипты -->
+    <script>
+        // Основной JavaScript код для сайта клана PvPch
+
+        document.addEventListener('DOMContentLoaded', function() {
+            // Инициализация всех компонентов
+            initNavigation();
+            initDonateCards();
+            initRuleCards();
+            initMemberCards();
+            initModerationCards();
+            initModals();
+            initCommandHover();
+            animateElements();
+            initMobileNavigation();
+            
+            // Показать первую секцию
+            showSection('description');
+        });
+
+        // Инициализация мобильной навигации
+        function initMobileNavigation() {
+            if (window.innerWidth <= 768) {
+                const nav = document.querySelector('.main-nav ul');
+                let isDown = false;
+                let startX;
+                let scrollLeft;
+
+                nav.addEventListener('mousedown', (e) => {
+                    isDown = true;
+                    nav.classList.add('active');
+                    startX = e.pageX - nav.offsetLeft;
+                    scrollLeft = nav.scrollLeft;
+                });
+
+                nav.addEventListener('mouseleave', () => {
+                    isDown = false;
+                    nav.classList.remove('active');
+                });
+
+                nav.addEventListener('mouseup', () => {
+                    isDown = false;
+                    nav.classList.remove('active');
+                });
+
+                nav.addEventListener('mousemove', (e) => {
+                    if (!isDown) return;
+                    e.preventDefault();
+                    const x = e.pageX - nav.offsetLeft;
+                    const walk = (x - startX) * 2;
+                    nav.scrollLeft = scrollLeft - walk;
+                });
+
+                // Touch events для мобильных
+                nav.addEventListener('touchstart', (e) => {
+                    isDown = true;
+                    startX = e.touches[0].pageX - nav.offsetLeft;
+                    scrollLeft = nav.scrollLeft;
+                });
+
+                nav.addEventListener('touchend', () => {
+                    isDown = false;
+                });
+
+                nav.addEventListener('touchmove', (e) => {
+                    if (!isDown) return;
+                    const x = e.touches[0].pageX - nav.offsetLeft;
+                    const walk = (x - startX) * 2;
+                    nav.scrollLeft = scrollLeft - walk;
+                });
+            }
+        }
+
+        // Инициализация навигации
+        function initNavigation() {
+            const navLinks = document.querySelectorAll('.nav-link');
+            
+            navLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    // Проверяем, не является ли ссылка внешней
+                    if (this.getAttribute('href') && this.getAttribute('href').startsWith('http')) {
+                        return; // Позволяем стандартное поведение для внешних ссылок
+                    }
+                    
+                    e.preventDefault();
+                    const sectionId = this.getAttribute('data-section');
+                    
+                    // Обновить активные элементы навигации
+                    navLinks.forEach(item => item.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    // Показать выбранную секцию
+                    showSection(sectionId);
+                    
+                    // На мобильных устройствах скроллим к началу секции
+                    if (window.innerWidth <= 768) {
+                        setTimeout(() => {
+                            const section = document.getElementById(sectionId);
+                            if (section) {
+                                const offset = 100; // Отступ сверху для навигации
+                                const bodyRect = document.body.getBoundingClientRect().top;
+                                const elementRect = section.getBoundingClientRect().top;
+                                const elementPosition = elementRect - bodyRect;
+                                const offsetPosition = elementPosition - offset;
+                                
+                                window.scrollTo({
+                                    top: offsetPosition,
+                                    behavior: 'smooth'
+                                });
+                            }
+                        }, 100);
+                    }
+                });
+            });
+        }
+
+        // Показать секцию контента
+        function showSection(sectionId) {
+            // Скрыть все секции
+            const sections = document.querySelectorAll('.content-section');
+            sections.forEach(section => {
+                section.classList.remove('active');
+            });
+            
+            // Показать выбранную секцию
+            const activeSection = document.getElementById(sectionId);
+            if (activeSection) {
+                activeSection.classList.add('active');
+                
+                // На мобильных устройствах плавный скролл к началу
+                if (window.innerWidth > 768) {
+                    activeSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            }
+        }
+
+        // Инициализация карточек донатов
+        function initDonateCards() {
+            const donateCards = document.querySelectorAll('.donate-card, .staff-card');
+            
+            donateCards.forEach(card => {
+                // Клик по кнопке "Команды"
+                const button = card.querySelector('.open-commands');
+                if (button) {
+                    button.addEventListener('click', function(e) {
+                        e.stopPropagation();
+                        const rank = this.getAttribute('data-rank');
+                        openCommandsModal(rank);
+                    });
+                }
+                
+                // Клик по всей карточке для перехода в магазин (только на мобильных)
+                if (window.innerWidth <= 768) {
+                    card.addEventListener('click', function(e) {
+                        if (!e.target.closest('.open-commands') && !e.target.closest('.rank-hover-info')) {
+                            const link = this.getAttribute('data-link');
+                            if (link) {
+                                window.open(link, '_blank');
+                            }
+                        }
+                    });
+                }
+                
+                // Наведение на карточку для показа дополнительной информации (только на десктопе)
+                if (window.innerWidth > 768) {
+                    card.addEventListener('mouseenter', function() {
+                        const hoverInfo = this.querySelector('.rank-hover-info');
+                        if (hoverInfo) {
+                            hoverInfo.style.opacity = '1';
+                            hoverInfo.style.transform = 'translateX(0)';
+                        }
+                    });
+                    
+                    card.addEventListener('mouseleave', function() {
+                        const hoverInfo = this.querySelector('.rank-hover-info');
+                        if (hoverInfo) {
+                            hoverInfo.style.opacity = '0';
+                            hoverInfo.style.transform = 'translateX(20px)';
+                        }
+                    });
+                }
+            });
+        }
+
+        // Инициализация карточек правил
+        function initRuleCards() {
+            const ruleCards = document.querySelectorAll('.rule-card');
+            
+            ruleCards.forEach(card => {
+                // Клик по кнопке "Подробнее"
+                const button = card.querySelector('.open-rule-modal');
+                if (button) {
+                    button.addEventListener('click', function(e) {
+                        e.stopPropagation();
+                        const ruleNumber = card.getAttribute('data-rule');
+                        openRuleModal(ruleNumber);
+                    });
+                }
+            });
+        }
+
+        // Инициализация карточек участников
+        function initMemberCards() {
+            const memberCards = document.querySelectorAll('.member-card');
+            
+            memberCards.forEach(card => {
+                // Клик по кнопке "Профиль"
+                const button = card.querySelector('.open-member-modal');
+                if (button) {
+                    button.addEventListener('click', function(e) {
+                        e.stopPropagation();
+                        const memberId = this.getAttribute('data-member');
+                        openMemberModal(memberId);
+                    });
+                }
+            });
+        }
+
+        // Инициализация карточек модерации
+        function initModerationCards() {
+            const moderCards = document.querySelectorAll('.moder-card');
+            
+            moderCards.forEach(card => {
+                card.addEventListener('click', function() {
+                    const moderId = this.getAttribute('data-moder');
+                    showModerProfile(moderId);
+                });
+            });
+        }
+
+        // Показать профиль модератора
+        function showModerProfile(moderId) {
+            alert('Профиль модератора пока не заполнен. Информация будет добавлена позже.');
+        }
+
+        // Инициализация модальных окон
+        function initModals() {
+            // Закрытие модальных окон
+            const closeButtons = document.querySelectorAll('.close-modal, .btn-close');
+            closeButtons.forEach(button => {
+                button.addEventListener('click', closeModal);
+            });
+            
+            // Закрытие при клике вне модального окна
+            const modals = document.querySelectorAll('.modal');
+            modals.forEach(modal => {
+                modal.addEventListener('click', function(e) {
+                    if (e.target === this) {
+                        closeModal();
+                    }
+                });
+            });
+            
+            // Кнопка истории клана
+            const historyBtn = document.querySelector('[data-modal="historyModal"]');
+            if (historyBtn) {
+                historyBtn.addEventListener('click', function() {
+                    openHistoryModal();
+                });
+            }
+            
+            // Закрытие по Escape
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'Escape') {
+                    closeModal();
+                }
+            });
+            
+            // Предотвращение закрытия при клике внутри модального окна
+            const modalContents = document.querySelectorAll('.modal-content');
+            modalContents.forEach(content => {
+                content.addEventListener('click', function(e) {
+                    e.stopPropagation();
+                });
+            });
+        }
+
+        // Открытие модального окна с командами
+        function openCommandsModal(rank) {
+            const modal = document.getElementById('commandsModal');
+            const rankName = document.getElementById('rankName');
+            const commandsList = document.getElementById('commandsList');
+            const rankData = getRankData(rank);
+            
+            // Установить название ранга
+            rankName.textContent = rankData.name;
+            
+            // Заполнить список команд
+            commandsList.innerHTML = '';
+            rankData.commands.forEach(command => {
+                const commandElement = document.createElement('div');
+                commandElement.className = 'command-item';
+                commandElement.setAttribute('data-command', command.id);
+                
+                commandElement.innerHTML = `
+                    <div class="command-name">/${command.name}</div>
+                    <div class="command-desc">${command.description}</div>
+                `;
+                
+                if (window.innerWidth > 768) {
+                    commandElement.addEventListener('mouseenter', function() {
+                        showCommandInfo(command);
+                    });
+                } else {
+                    commandElement.addEventListener('click', function() {
+                        showCommandInfo(command);
+                    });
+                }
+                
+                commandsList.appendChild(commandElement);
+            });
+            
+            // Показать первую команду по умолчанию
+            if (rankData.commands.length > 0) {
+                showCommandInfo(rankData.commands[0]);
+            }
+            
+            // Обновить кнопку "Приобрести" с правильной ссылкой
+            const purchaseBtn = modal.querySelector('.btn-donate');
+            if (purchaseBtn) {
+                // Находим карточку с этим рангом для получения ссылки
+                const card = document.querySelector(`.donate-card[data-rank="${rank}"]`);
+                const purchaseLink = card ? card.getAttribute('data-link') : 'https://pvpchmine.easydonate.ru/';
+                
+                // Если кнопка уже ссылка, обновляем href
+                if (purchaseBtn.tagName === 'A') {
+                    purchaseBtn.href = purchaseLink;
+                }
+            }
+            
+            // Показать модальное окно
+            modal.style.display = 'block';
+            document.body.style.overflow = 'hidden';
+            
+            // На мобильных устройствах адаптивный дизайн
+            if (window.innerWidth <= 768) {
+                const modalBody = modal.querySelector('.modal-body');
+                modalBody.style.flexDirection = 'column';
+                modalBody.style.maxHeight = '70vh';
+            }
+        }
+
+        // Показать информацию о команде
+        function showCommandInfo(command) {
+            const infoDetails = document.getElementById('infoDetails');
+            
+            infoDetails.innerHTML = `
+                <h4>/${command.name}</h4>
+                <p>${command.fullDescription}</p>
+                <p><strong>Использование:</strong> <code>/${command.usage}</code></p>
+                <p><strong>Доступно с:</strong> ${command.access}</p>
+                ${command.examples ? `<p><strong>Примеры:</strong></p><ul>${command.examples.map(example => `<li><code>${example}</code></li>`).join('')}</ul>` : ''}
+                ${command.notes ? `<p><strong>Примечания:</strong> ${command.notes}</p>` : ''}
+            `;
+        }
+
+        // Инициализация hover эффектов для команд
+        function initCommandHover() {
+            // Уже реализовано в openCommandsModal через addEventListener
+        }
+
+        // Открытие модального окна с правилом
+        function openRuleModal(ruleNumber) {
+            const modal = document.getElementById('ruleModal');
+            const modalTitle = document.getElementById('ruleModalTitle');
+            const modalContent = document.getElementById('ruleModalContent');
+            const ruleData = getRuleData(ruleNumber);
+            
+            modalTitle.textContent = ruleData.title;
+            modalContent.innerHTML = ruleData.content;
+            
+            modal.style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        }
+
+        // Открытие модального окна с историей
+        function openHistoryModal() {
+            const modal = document.getElementById('historyModal');
+            modal.style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        }
+
+        // Открытие модального окна с участником
+        function openMemberModal(memberId) {
+            const modal = document.getElementById('memberModal');
+            const modalTitle = document.getElementById('memberModalTitle');
+            const modalContent = document.getElementById('memberModalContent');
+            const memberData = getMemberData(memberId);
+            
+            modalTitle.textContent = memberData.name;
+            modalContent.innerHTML = memberData.content;
+            
+            modal.style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        }
+
+        // Закрытие модального окна
+        function closeModal() {
+            const modals = document.querySelectorAll('.modal');
+            modals.forEach(modal => {
+                modal.style.display = 'none';
+            });
+            document.body.style.overflow = 'auto';
+        }
+
+        // Анимация элементов при скролле
+        function animateElements() {
+            const animatedCards = document.querySelectorAll('.animated-card');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            animatedCards.forEach(card => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(20px)';
+                card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                observer.observe(card);
+            });
+            
+            // Анимация главного заголовка
+            const mainTitle = document.getElementById('mainTitle');
+            if (mainTitle) {
+                let hue = 0;
+                const colorInterval = setInterval(() => {
+                    hue = (hue + 1) % 360;
+                    mainTitle.style.background = `linear-gradient(to right, hsl(${hue}, 100%, 60%), hsl(${(hue + 60) % 360}, 100%, 60%), hsl(${(hue + 120) % 360}, 100%, 60%), hsl(${(hue + 180) % 360}, 100%, 60%), hsl(${(hue + 240) % 360}, 100%, 60%))`;
+                    mainTitle.style.webkitBackgroundClip = 'text';
+                    mainTitle.style.backgroundClip = 'text';
+                }, 100);
+                
+                // Очистка интервала при скрытии страницы
+                document.addEventListener('visibilitychange', function() {
+                    if (document.hidden) {
+                        clearInterval(colorInterval);
+                    }
+                });
+            }
+        }
+
+        // Данные о рангах и командах
+        function getRankData(rankId) {
+            const ranks = {
+                player: {
+                    name: "Игрок",
+                    commands: [
+                        { id: "help", name: "help", description: "Помощь по командам", fullDescription: "Отображает список доступных команд или информацию о конкретной команде.", usage: "help [команда]", access: "ранга Игрок", examples: ["/help", "/help home"] },
+                        { id: "msg", name: "msg", description: "Личное сообщение", fullDescription: "Отправляет личное сообщение другому игроку.", usage: "msg <игрок> <сообщение>", access: "ранга Игрок", examples: ["/msg PlayerName привет!"] },
+                        { id: "list", name: "list", description: "Список игроков", fullDescription: "Показывает список игроков онлайн на сервере.", usage: "list", access: "ранга Игрок", examples: ["/list"] }
+                    ]
+                },
+                peasant: {
+                    name: "Крестьянин",
+                    commands: [
+                        { id: "home", name: "home", description: "Телепортация домой", fullDescription: "Телепортирует вас к установленной точке дома. Можно установить несколько домов.", usage: "home [название]", access: "ранга Крестьянин", examples: ["/home", "/home base", "/home set base"] },
+                        { id: "warp", name: "warp", description: "Телепортация к варпам", fullDescription: "Телепортирует к общедоступным варпам сервера.", usage: "warp <название>", access: "ранга Крестьянин", examples: ["/warp spawn", "/warp shop"] },
+                        { id: "tpa", name: "tpa", description: "Запрос телепортации", fullDescription: "Отправляет запрос на телепортацию к другому игроку.", usage: "tpa <игрок>", access: "ранга Крестьянин", examples: ["/tpa PlayerName"] },
+                        { id: "hat", name: "hat", description: "Надеть блок как шляпу", fullDescription: "Помещает блок, который вы держите в руке, на вашу голову как шляпу.", usage: "hat", access: "ранга Крестьянин", examples: ["/hat"] },
+                        { id: "feed", name: "feed", description: "Восстановить сытость", fullDescription: "Восстанавливает вашу шкалу сытости до максимума.", usage: "feed", access: "ранга Крестьянин", examples: ["/feed"] }
+                    ]
+                },
+                warrior: {
+                    name: "Воин",
+                    commands: [
+                        { id: "kit", name: "kit", description: "Получить набор", fullDescription: "Выдает набор предметов, доступный для вашего ранга. Доступно раз в сутки.", usage: "kit [название]", access: "ранга Воин", examples: ["/kit", "/kit warrior"] },
+                        { id: "repair", name: "repair", description: "Починить предмет", fullDescription: "Чинит предмет, который вы держите в руке.", usage: "repair", access: "ранга Воин", examples: ["/repair"] },
+                        { id: "workbench", name: "workbench", description: "Открыть верстак", fullDescription: "Открывает интерфейс верстака, где бы вы ни находились.", usage: "workbench", access: "ранга Воин", examples: ["/workbench"] },
+                        { id: "enderchest", name: "enderchest", description: "Открыть эндерсундук", fullDescription: "Открывает ваш личный эндерсундук из любого места.", usage: "enderchest", access: "ранга Воин", examples: ["/enderchest"] },
+                        { id: "craft", name: "craft", description: "Открыть стол крафта", fullDescription: "Открывает интерфейс стола крафта.", usage: "craft", access: "ранга Воин", examples: ["/craft"] }
+                    ]
+                },
+                wanderer: {
+                    name: "Странник",
+                    commands: [
+                        { id: "fly", name: "fly", description: "Режим полета", fullDescription: "Включает или выключает режим полета. Доступно только в разрешенных мирах.", usage: "fly", access: "ранга Странник", examples: ["/fly"] },
+                        { id: "speed", name: "speed", description: "Изменение скорости", fullDescription: "Изменяет вашу скорость ходьбы или полета.", usage: "speed <1-10>", access: "ранга Странник", examples: ["/speed 5", "/speed fly 3"] },
+                        { id: "jump", name: "jump", description: "Телепортация вперед", fullDescription: "Телепортирует вас в направлении взгляда на указанное расстояние.", usage: "jump [расстояние]", access: "ранга Странник", examples: ["/jump", "/jump 10"] },
+                        { id: "top", name: "top", description: "На верх", fullDescription: "Телепортирует на верхний блок в вашем текущем местоположении.", usage: "top", access: "ранга Странник", examples: ["/top"] }
+                    ]
+                },
+                explorer: {
+                    name: "Исследователь",
+                    commands: [
+                        { id: "nightvision", name: "nightvision", description: "Ночное зрение", fullDescription: "Включает или выключает эффект ночного зрения.", usage: "nightvision", access: "ранга Исследователь", examples: ["/nightvision"] },
+                        { id: "heal", name: "heal", description: "Лечение", fullDescription: "Восстанавливает все ваше здоровье.", usage: "heal", access: "ранга Исследователь", examples: ["/heal"] },
+                        { id: "ptime", name: "ptime", description: "Личное время", fullDescription: "Изменяет время суток только для вас.", usage: "ptime <время>", access: "ранга Исследователь", examples: ["/ptime day", "/ptime reset"] },
+                        { id: "pweather", name: "pweather", description: "Личная погода", fullDescription: "Изменяет погоду только для вас.", usage: "pweather <погода>", access: "ранга Исследователь", examples: ["/pweather sun", "/pweather storm"] }
+                    ]
+                },
+                baron: {
+                    name: "Барон",
+                    commands: [
+                        { id: "vanish", name: "vanish", description: "Режим невидимости", fullDescription: "Делает вас невидимым для других игроков.", usage: "vanish", access: "ранга Барон", examples: ["/vanish"] },
+                        { id: "god", name: "god", description: "Режим бога", fullDescription: "Включает неуязвимость к урону.", usage: "god", access: "ранга Барон", examples: ["/god"] },
+                        { id: "near", name: "near", description: "Ближайшие игроки", fullDescription: "Показывает игроков в радиусе 100 блоков от вас.", usage: "near", access: "ранга Барон", examples: ["/near"] },
+                        { id: "invsee", name: "invsee", description: "Просмотр инвентаря", fullDescription: "Позволяет просмотреть инвентарь другого игрока.", usage: "invsee <игрок>", access: "ранга Барон", examples: ["/invsee PlayerName"] }
+                    ]
+                },
+                prince: {
+                    name: "Князь",
+                    commands: [
+                        { id: "firework", name: "firework", description: "Создать фейерверк", fullDescription: "Создает фейерверк в вашем местоположении.", usage: "firework", access: "ранга Князь", examples: ["/firework"] },
+                        { id: "lightning", name: "lightning", description: "Молния", fullDescription: "Вызывает молнию в указанном месте или на игроке.", usage: "lightning [игрок]", access: "ранга Князь", examples: ["/lightning", "/lightning PlayerName"] },
+                        { id: "smite", name: "smite", description: "Наказать игрока", fullDescription: "Наносит урон игроку молнией.", usage: "smite <игрок>", access: "ранга Князь", examples: ["/smite PlayerName"] }
+                    ]
+                },
+                emperor: {
+                    name: "Император",
+                    commands: [
+                        { id: "vip", name: "vip", description: "Доступ к VIP зонам", fullDescription: "Телепортирует в специальные VIP зоны сервера.", usage: "vip", access: "ранга Император", examples: ["/vip"] },
+                        { id: "fixall", name: "fixall", description: "Починить все предметы", fullDescription: "Чинит все предметы в вашем инвентаре.", usage: "fixall", access: "ранга Император", examples: ["/fixall"] },
+                        { id: "ec", name: "ec", description: "Эндерсундук игрока", fullDescription: "Открывает эндерсундук другого игрока.", usage: "ec <игрок>", access: "ранга Император", examples: ["/ec PlayerName"] },
+                        { id: "search", name: "search", description: "Поиск предметов", fullDescription: "Ищет предметы в инвентарях других игроков.", usage: "search <игрок> <предмет>", access: "ранга Император", examples: ["/search PlayerName diamond"] }
+                    ]
+                },
+                karol: {
+                    name: "Кароль",
+                    commands: [
+                        { id: "karol1", name: "god", description: "Режим бога", fullDescription: "Включает неуязвимость к урону на определенное время.", usage: "god [время]", access: "ранга Кароль", examples: ["/god", "/god 60"] },
+                        { id: "karol2", name: "vanish", description: "Невидимость", fullDescription: "Делает вас невидимым для других игроков.", usage: "vanish", access: "ранга Кароль", examples: ["/vanish"] },
+                        { id: "karol3", name: "fly", description: "Полёт", fullDescription: "Включает режим полета в любых мирах.", usage: "fly", access: "ранга Кароль", examples: ["/fly"] },
+                        { id: "karol4", name: "speed", description: "Скорость", fullDescription: "Устанавливает вашу скорость передвижения.", usage: "speed <1-10>", access: "ранга Кароль", examples: ["/speed 10", "/speed fly 5"] },
+                        { id: "karol5", name: "heal", description: "Лечение", fullDescription: "Восстанавливает здоровье и сытость.", usage: "heal [игрок]", access: "ранга Кароль", examples: ["/heal", "/heal PlayerName"] }
+                    ]
+                },
+                overlord: {
+                    name: "Повелитель",
+                    commands: [
+                        { id: "overlord1", name: "allcommands", description: "Все команды", fullDescription: "Открывает доступ ко всем командам сервера.", usage: "allcommands", access: "ранга Повелитель", examples: ["/allcommands"] },
+                        { id: "overlord2", name: "tphere", description: "Телепортировать к себе", fullDescription: "Телепортирует игрока к вам.", usage: "tphere <игрок>", access: "ранга Повелитель", examples: ["/tphere PlayerName"] },
+                        { id: "overlord3", name: "inventorysee", description: "Просмотр инвентаря", fullDescription: "Позволяет просмотреть инвентарь другого игрока.", usage: "inventorysee <игрок>", access: "ранга Повелитель", examples: ["/inventorysee PlayerName"] },
+                        { id: "overlord4", name: "enderchestsee", description: "Просмотр эндерсундука", fullDescription: "Позволяет просмотреть эндерсундук другого игрока.", usage: "enderchestsee <игрок>", access: "ранга Повелитель", examples: ["/enderchestsee PlayerName"] },
+                        { id: "overlord5", name: "repairall", description: "Починить всё", fullDescription: "Чинит все предметы в вашем инвентаре.", usage: "repairall", access: "ранга Повелитель", examples: ["/repairall"] }
+                    ]
+                }
+            };
+            
+            return ranks[rankId] || ranks.player;
+        }
+
+        // Данные о правилах
+        function getRuleData(ruleNumber) {
+            const rules = {
+                "1": {
+                    title: "Общие положения",
+                    content: `
+                        <div class="rule-detail">
+                            <h3>Полное описание правила</h3>
+                            <p>Игрок, заходя на сервер, автоматически соглашается со всеми правилами.</p>
+                            
+                            <h4>Конкретные требования:</h4>
+                            <ul>
+                                <li>1.1: Игрок, заходя на сервер, автоматически соглашается со всеми правилами.</li>
+                                <li>1.2: Незнание правил не освобождает от ответственности.</li>
+                                <li>1.3: Администрация имеет полное право на применение мер наказания без предупреждения.</li>
+                                <li>1.4: Решение администрации является окончательным и не подлежит обжалованию.</li>
+                                <li>1.5: Администрация не обязана объяснять причины наказания.</li>
+                                <li>1.6: Игрок несёт полную ответственность за безопасность своего аккаунта.</li>
+                                <li>1.7: Запрещено выдавать себя за администратора или представителя проекта.</li>
+                            </ul>
+                            
+                            <h4>Наказания за нарушение:</h4>
+                            <ul>
+                                <li>Нарушение 1.7: Бан на 30 дней</li>
+                                <li>Другие нарушения: По усмотрению администрации</li>
+                            </ul>
+                        </div>
+                    `
+                },
+                "2": {
+                    title: "Игровой процесс",
+                    content: `
+                        <div class="rule-detail">
+                            <h3>Требования к игровому процессу</h3>
+                            <p>Разрешено использовать все игровые механики, если они не нарушают стабильность сервера.</p>
+                            
+                            <h4>Конкретные требования:</h4>
+                            <ul>
+                                <li>2.1: Разрешено использовать все игровые механики, если они не нарушают стабильность сервера.</li>
+                                <li>2.3: Разрешено создание кланов, союзов.</li>
+                                <li>2.4: Администрация не вмешивается в игровые конфликты, если не нарушены основные правила.</li>
+                                <li>2.5: Запрещено умышленно перегружать сервер (лаг-машины, чрезмерные редстоун-схемы и т.п.).</li>
+                                <li>2.6: Запрещено использовать дыры или недоработки плагинов для получения преимущества.</li>
+                            </ul>
+                            
+                            <h4>Наказания за нарушение:</h4>
+                            <ul>
+                                <li>2.5: Предупреждение → Бан на 7 дней</li>
+                                <li>2.6: Бан на 3 дня до 14 дней</li>
+                            </ul>
+                        </div>
+                    `
+                },
+                "3": {
+                    title: "Клиенты и модификации",
+                    content: `
+                        <div class="rule-detail">
+                            <h3>Клиенты и модификации</h3>
+                            <p>Запрещены любые модификации, дающие преимущество (читы, x-ray, макросы и т.п.).</p>
+                            
+                            <h4>Конкретные требования:</h4>
+                            <ul>
+                                <li>3.1: Запрещены любые модификации, дающие преимущество (читы, x-ray, макросы, автокликеры, ESP и т.п.).</li>
+                                <li>3.2: Запрещено использование сторонних клиентов (LiquidBounce, Sigma, Aristois и др.).</li>
+                                <li>3.3: Разрешены только визуальные моды, не влияющие на баланс (оптимизация, шейдеры, миникарта без игроков).</li>
+                                <li>3.4: Попытка скрыть использование запрещённых модов или подменить файлы клиента.</li>
+                            </ul>
+                            
+                            <h4>Наказания за нарушение:</h4>
+                            <ul>
+                                <li>3.1: Бан от 1 часа до 7 дней</li>
+                                <li>3.2: Бан на 20 дней</li>
+                                <li>3.4: Бан на 30 дней</li>
+                            </ul>
+                        </div>
+                    `
+                },
+                "4": {
+                    title: "Баги и эксплойты",
+                    content: `
+                        <div class="rule-detail">
+                            <h3>Баги и эксплойты</h3>
+                            <p>Запрещено использование дюпов, эксплойтов, багов инвентаря и гличей блоков.</p>
+                            
+                            <h4>Конкретные требования:</h4>
+                            <ul>
+                                <li>4.1: Запрещено использование дюпов, эксплойтов, багов инвентаря и гличей блоков.</li>
+                                <li>4.2: Запрещено создание лаг-машин, автогенераторов, устройств для перегрузки сервера.</li>
+                                <li>4.3: Обнаружив баг — игрок обязан сообщить администрации.</li>
+                            </ul>
+                            
+                            <h4>Наказания и награды:</h4>
+                            <ul>
+                                <li>4.1: Бан на 30 дней + удаление ресурсов</li>
+                                <li>4.2: Бан на 14 дней</li>
+                                <li>4.3: Награда: бонус от администрации</li>
+                            </ul>
+                        </div>
+                    `
+                }
+            };
+            
+            return rules[ruleNumber] || rules["1"];
+        }
+
+        // Данные об участниках
+        function getMemberData(memberId) {
+            const members = {
+                "maksspro": {
+                    name: "MAKSSPRO - Лидер клана",
+                    content: `
+                        <div class="member-detail">
+                            <div class="member-header">
+                                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Maksspro&backgroundColor=ff00ff" alt="MAKSSPRO" style="width: 120px; height: 120px; border-radius: 50%; border: 3px solid #32CD32;">
+                                <div>
+                                    <h3 style="color: #32CD32; margin-bottom: 5px;">MAKSSPRO</h3>
+                                    <p style="color: #ffd700; font-size: 1.2rem;">Глава клана, Основатель</p>
+                                    <p style="color: #b0b0c0;">В клане с: 2014</p>
+                                    <div class="member-tags">
+                                        <span class="member-tag" style="background: rgba(50, 205, 50, 0.2); color: #32CD32;">Основатель</span>
+                                        <span class="member-tag" style="background: rgba(255, 215, 0, 0.2); color: #ffd700;">Стратег</span>
+                                        <span class="member-tag" style="background: rgba(138, 43, 226, 0.2); color: #8a2be2;">Лидер</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div style="margin-top: 30px;">
+                                <h4>Биография</h4>
+                                <p>Основатель и идейный вдохновитель клана PvPch. Создал клан в 2014 году на сервере PlayMine и привел его в топ-5 среди всех кланов. Под его руководством клан пережил несколько переходов на новые сервера и сохранил свою идентичность.</p>
+                                
+                                <h4>Достижения</h4>
+                                <ul>
+                                    <li>Основал клан PvPch в 2014 году</li>
+                                    <li>Привел клан в топ-5 сервера PlayMine в 2015-2016 годах</li>
+                                    <li>Организовал более 50 успешных клановых войн</li>
+                                    <li>Разработал систему рангов и внутреннюю экономику клана</li>
+                                    <li>Заключил 10+ союзных договоров с другими кланами</li>
+                                </ul>
+                                
+                                <h4>Статистика</h4>
+                                <div class="member-stats-grid">
+                                    <div class="stat-item">
+                                        <div class="stat-value">10.5</div>
+                                        <div class="stat-label">лет в клане</div>
+                                    </div>
+                                    <div class="stat-item">
+                                        <div class="stat-value">50+</div>
+                                        <div class="stat-label">побед в войнах</div>
+                                    </div>
+                                    <div class="stat-item">
+                                        <div class="stat-value">300+</div>
+                                        <div class="stat-label">участников</div>
+                                    </div>
+                                    <div class="stat-item">
+                                        <div class="stat-value">Топ-5</div>
+                                        <div class="stat-label">лучшая позиция</div>
+                                    </div>
+                                </div>
+                                
+                                <h4>Контакты</h4>
+                                <div class="contact-info">
+                                    <p><i class="fab fa-discord"></i> Discord: В разработке</p>
+                                    <p><i class="fab fa-telegram"></i> Telegram: @MAKSSPRO2001</p>
+                                    <p><i class="fab fa-vk"></i> Вконтакте: В разработке</p>
+                                </div>
+                            </div>
+                        </div>
+                    `
+                },
+                "karakurt": {
+                    name: "KARAKURT_ - Главный помощник",
+                    content: `
+                        <div class="member-detail">
+                            <div class="member-header">
+                                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Karakurt&backgroundColor=ffd700" alt="KARAKURT_" style="width: 120px; height: 120px; border-radius: 50%; border: 3px solid #FF8C00;">
+                                <div>
+                                    <h3 style="color: #FF8C00; margin-bottom: 5px;">KARAKURT_</h3>
+                                    <p style="color: #ffd700; font-size: 1.2rem;">Главный помощник</p>
+                                    <p style="color: #b0b0c0;">В клане с: 2022</p>
+                                    <div class="member-tags">
+                                        <span class="member-tag" style="background: rgba(255, 140, 0, 0.2); color: #FF8C00;">Дипломат</span>
+                                        <span class="member-tag" style="background: rgba(30, 144, 255, 0.2); color: #1E90FF;">Переговорщик</span>
+                                        <span class="member-tag" style="background: rgba(255, 215, 0, 0.2); color: #ffd700;">Помощник</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div style="margin-top: 30px;">
+                                <h4>Роль в клане</h4>
+                                <p>Правая рука главы клана, отвечает за внешние связи и переговоры с другими кланами. Основной дипломат и представитель клана на межклановых встречах.</p>
+                                
+                                <h4>Достижения</h4>
+                                <ul>
+                                    <li>Заключил 20+ мирных договоров с вражескими кланами</li>
+                                    <li>Разрешил 15+ межклановых конфликтов без применение силы</li>
+                                    <li>Представитель клана на всех серверных мероприятиях</li>
+                                    <li>Организовал 5 успешных альянсов</li>
+                                    <li>Перевел клановые правила на 3 языка</li>
+                                </ul>
+                                
+                                <h4>Навыки</h4>
+                                <div class="skills-list">
+                                    <span class="skill">Дипломатия</span>
+                                    <span class="skill">Переговоры</span>
+                                    <span class="skill">Английский язык</span>
+                                    <span class="skill">Конфликтология</span>
+                                    <span class="skill">Публичные выступления</span>
+                                </div>
+                                
+                                <h4>Контакты</h4>
+                                <div class="contact-info">
+                                    <p><i class="fab fa-discord"></i> Discord: В разработке</p>
+                                    <p><i class="fab fa-telegram"></i> Telegram: @QBuilderllQ</p>
+                                </div>
+                            </div>
+                        </div>
+                    `
+                },
+                "qwertzxq": {
+                    name: "qWertzxq - Заместитель лидера",
+                    content: `
+                        <div class="member-detail">
+                            <div class="member-header">
+                                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Qwertzxq&backgroundColor=1e90ff" alt="qWertzxq" style="width: 120px; height: 120px; border-radius: 50%; border: 3px solid #4169E1;">
+                                <div>
+                                    <h3 style="color: #4169E1; margin-bottom: 5px;">qWertzxq</h3>
+                                    <p style="color: #ffd700; font-size: 1.2rem;">Заместитель лидера</p>
+                                    <p style="color: #b0b0c0;">В клане с: 2020</p>
+                                    <div class="member-tags">
+                                        <span class="member-tag" style="background: rgba(65, 105, 225, 0.2); color: #4169E1;">Организатор</span>
+                                        <span class="member-tag" style="background: rgba(50, 205, 50, 0.2); color: #32CD32;">Наставник</span>
+                                        <span class="member-tag" style="background: rgba(255, 140, 0, 0.2); color: #FF8C00;">Координатор</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div style="margin-top: 30px;">
+                                <h4>Обязанности</h4>
+                                <p>Делает работу, если лидер будет занят. Отвечает за внутренние дела клана, координацию активностей и набор новых участников.</p>
+                                
+                                <h4>Основные задачи</h4>
+                                <ul>
+                                    <li>Координация ежедневных активностей клана</li>
+                                    <li>Набор и обучение новых участников</li>
+                                    <li>Решение внутренних вопросов и конфликтов</li>
+                                    <li>Организация тренировок и ивентов</li>
+                                    <li>Ведение клановой статистики</li>
+                                </ul>
+                                
+                                <h4>Статистика</h4>
+                                <div class="member-stats-grid">
+                                    <div class="stat-item">
+                                        <div class="stat-value">100+</div>
+                                        <div class="stat-label">обученных новичков</div>
+                                    </div>
+                                    <div class="stat-item">
+                                        <div class="stat-value">30+</div>
+                                        <div class="stat-label">организованных ивентов</div>
+                                    </div>
+                                    <div class="stat-item">
+                                        <div class="stat-value">8</div>
+                                        <div class="stat-label">лет в клане</div>
+                                    </div>
+                                </div>
+                                
+                                <h4>Контакты</h4>
+                                <div class="contact-info">
+                                    <p><i class="fab fa-discord"></i> Telegram: @kyb_player</p>
+                                    <p>Для вопросов по вступлению в клан</p>
+                                </div>
+                            </div>
+                        </div>
+                    `
+                },
+                "moriarty": {
+                    name: "MORIARTY - Технический специалист",
+                    content: `
+                        <div class="member-detail">
+                            <div class="member-header">
+                                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Moriarty&backgroundColor=9370db" alt="MORIARTY" style="width: 120px; height: 120px; border-radius: 50%; border: 3px solid #DC143C;">
+                                <div>
+                                    <h3 style="color: #DC143C; margin-bottom: 5px;">MORIARTY</h3>
+                                    <p style="color: #ffd700; font-size: 1.2rem;">Технический специалист</p>
+                                    <p style="color: #b0b0c0;">В клане с: 2021</p>
+                                    <div class="member-tags">
+                                        <span class="member-tag" style="background: rgba(220, 20, 60, 0.2); color: #DC143C;">Техник</span>
+                                        <span class="member-tag" style="background: rgba(138, 43, 226, 0.2); color: #8a2be2;">Разработчик</span>
+                                        <span class="member-tag" style="background: rgba(30, 144, 255, 0.2); color: #1E90FF;">Поддержка</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div style="margin-top: 30px;">
+                                <h4>Специализация</h4>
+                                <p>Человек, который помогает по плагинам сервера и техническим вопросам. Отвечает за работоспособность клановых систем и техническую поддержку участников.</p>
+                                
+                                <h4>Навыки</h4>
+                                <ul>
+                                    <li>Настройка и кастомизация плагинов Minecraft</li>
+                                    <li>Техническая поддержка участников клана</li>
+                                    <li>Разработка кастомных функций для сервера</li>
+                                    <li>Оптимизация производительности</li>
+                                    <li>Решение технических проблем</li>
+                                </ul>
+                                
+                                <h4>Реализованные проекты</h4>
+                                <ul>
+                                    <li>Система клановой экономики</li>
+                                    <li>Кастомные PvP арены</li>
+                                    <li>Автоматическая система репортов</li>
+                                    <li>Бот для Discord с интеграцией с сервером</li>
+                                    <li>Система достижений клана</li>
+                                </ul>
+                                
+                                <h4>Контакты</h4>
+                                <div class="contact-info">
+                                    <p><i class="fab fa-discord"></i> В разработке</p>
+                                    <p>Только по техническим вопросам</p>
+                                </div>
+                            </div>
+                        </div>
+                    `
+                },
+                "myx": {
+                    name: "MyX - Главный строитель",
+                    content: `
+                        <div class="member-detail">
+                            <div class="member-header">
+                                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=MyX&backgroundColor=32cd32" alt="MyX" style="width: 120px; height: 120px; border-radius: 50%; border: 3px solid #FFD700;">
+                                <div>
+                                    <h3 style="color: #FFD700; margin-bottom: 5px;">MyX</h3>
+                                    <p style="color: #ffd700; font-size: 1.2rem;">Главный строитель</p>
+                                    <p style="color: #b0b0c0;">В клане с: 2022</p>
+                                    <div class="member-tags">
+                                        <span class="member-tag" style="background: rgba(255, 215, 0, 0.2); color: #FFD700;">Архитектор</span>
+                                        <span class="member-tag" style="background: rgba(50, 205, 50, 0.2); color: #32CD32;">Строитель</span>
+                                        <span class="member-tag" style="background: rgba(138, 43, 226, 0.2); color: #8a2be2;">Дизайнер</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div style="margin-top: 30px;">
+                                <h4>Специализация</h4>
+                                <p>Отвечает за строительство клановых сооружений, баз и оборонительных структур. Создает уникальные архитектурные проекты для нужд клана.</p>
+                                
+                                <h4>Построенные объекты</h4>
+                                <ul>
+                                    <li>Главная клановая база "Цитадель PvPch"</li>
+                                    <li>5 оборонительных форпостов на границах территорий</li>
+                                    <li>Автоматические фермы ресурсов</li>
+                                    <li>Торговый комплекс для взаимодействия с другими кланами</li>
+                                    <li>Тренировочные арены для новичков</li>
+                                    <li>Система подземных тоннелей и убежищ</li>
+                                </ul>
+                                
+                                <h4>Стиль строительства</h4>
+                                <p>Сочетает функциональность с эстетикой. Специализируется на оборонительных сооружениях в средневековом и футуристическом стилях.</p>
+                                
+                                <h4>Контакты</h4>
+                                <div class="contact-info">
+                                    <p><i class="fab fa-discord"></i> В разработке</p>
+                                    <p>Для заказов на строительство</p>
+                                </div>
+                            </div>
+                        </div>
+                    `
+                },
+                "kirilleazy": {
+                    name: "kirilleazy - Активный участник",
+                    content: `
+                        <div class="member-detail">
+                            <div class="member-header">
+                                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Kirilleazy&backgroundColor=ff8c00" alt="kirilleazy" style="width: 120px; height: 120px; border-radius: 50%; border: 3px solid #FF4500;">
+                                <div>
+                                    <h3 style="color: #FF4500; margin-bottom: 5px;">kirilleazy</h3>
+                                    <p style="color: #ffd700; font-size: 1.2rem;">Активный участник</p>
+                                    <p style="color: #b0b0c0;">В клане с: 2022</p>
+                                    <div class="member-tags">
+                                        <span class="member-tag" style="background: rgba(255, 69, 0, 0.2); color: #FF4500;">Помощник</span>
+                                        <span class="member-tag" style="background: rgba(255, 140, 0, 0.2); color: #FF8C00;">Добытчик</span>
+                                        <span class="member-tag" style="background: rgba(255, 215, 0, 0.2); color: #ffd700;">Активист</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div style="margin-top: 30px;">
+                                <h4>Роль в клане</h4>
+                                <p>Помогает в различных вопросах клана. Универсальный помощник и активный участник мероприятий. Основной добытчик ресурсов и помощник новичков.</p>
+                                
+                                <h4>Основные занятия</h4>
+                                <ul>
+                                    <li>Помощь новичкам в освоении механик игры</li>
+                                    <li>Организация и участие в ивентах</li>
+                                    <li>Сбор и распределение ресурсов для нужд клана</li>
+                                    <li>Участие во всех клановых войнах</li>
+                                    <li>Поддержание активности в клановом чате</li>
+                                </ul>
+                                
+                                <h4>Статистика ресурсов</h4>
+                                <div class="member-stats-grid">
+                                    <div class="stat-item">
+                                        <div class="stat-value">10k+</div>
+                                        <div class="stat-label">алмазов добыто</div>
+                                    </div>
+                                    <div class="stat-item">
+                                        <div class="stat-value">50+</div>
+                                        <div class="stat-label">обученных новичков</div>
+                                    </div>
+                                    <div class="stat-item">
+                                        <div class="stat-value">100%</div>
+                                        <div class="stat-label">посещаемость войн</div>
+                                    </div>
+                                </div>
+                                
+                                <h4>Контакты</h4>
+                                <div class="contact-info">
+                                    <p><i class="fab fa-discord"></i> В разработке</p>
+                                    <p>Для помощи новичкам и вопросов по ресурсам</p>
+                                </div>
+                            </div>
+                        </div>
+                    `
+                }
+            };
+            
+            return members[memberId] || members["maksspro"];
+        }
+
+        // Добавление стилей для модальных окон профилей
+        document.addEventListener('DOMContentLoaded', function() {
+            const style = document.createElement('style');
+            style.textContent = `
+                .member-detail {
+                    padding: 20px;
+                }
+                
+                .member-header {
+                    display: flex;
+                    gap: 25px;
+                    align-items: center;
+                    margin-bottom: 30px;
+                    padding-bottom: 20px;
+                    border-bottom: 2px solid rgba(138, 43, 226, 0.3);
+                }
+                
+                .member-tags {
+                    display: flex;
+                    gap: 10px;
+                    margin-top: 10px;
+                    flex-wrap: wrap;
+                }
+                
+                .member-tag {
+                    padding: 5px 12px;
+                    border-radius: 20px;
+                    font-size: 0.9rem;
+                    font-weight: 600;
+                }
+                
+                .member-stats-grid {
+                    display: grid;
+                    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+                    gap: 15px;
+                    margin: 20px 0;
+                }
+                
+                .stat-item {
+                    text-align: center;
+                    padding: 15px;
+                    background: rgba(30, 30, 60, 0.5);
+                    border-radius: 10px;
+                    border: 1px solid rgba(138, 43, 226, 0.2);
+                }
+                
+                .stat-value {
+                    font-size: 2rem;
+                    font-weight: 700;
+                    color: var(--primary-yellow);
+                    font-family: 'Orbitron', sans-serif;
+                    margin-bottom: 5px;
+                }
+                
+                .stat-label {
+                    font-size: 0.9rem;
+                    color: var(--text-gray);
+                }
+                
+                .skills-list {
+                    display: flex;
+                    flex-wrap: wrap;
+                    gap: 10px;
+                    margin: 15px 0;
+                }
+                
+                .skill {
+                    padding: 8px 15px;
+                    background: rgba(30, 144, 255, 0.1);
+                    color: var(--primary-blue);
+                    border-radius: 5px;
+                    font-size: 0.9rem;
+                    border: 1px solid rgba(30, 144, 255, 0.2);
+                }
+                
+                .contact-info {
+                    background: rgba(20, 20, 40, 0.5);
+                    padding: 20px;
+                    border-radius: 10px;
+                    margin-top: 20px;
+                    border: 1px solid rgba(138, 43, 226, 0.2);
+                }
+                
+                .contact-info p {
+                    display: flex;
+                    align-items: center;
+                    gap: 10px;
+                    margin-bottom: 10px;
+                    color: var(--text-light);
+                }
+                
+                .contact-info i {
+                    color: var(--primary-purple);
+                    width: 20px;
+                }
+                
+                @media (max-width: 768px) {
+                    .member-header {
+                        flex-direction: column;
+                        text-align: center;
+                    }
+                    
+                    .member-tags {
+                        justify-content: center;
+                    }
+                    
+                    .skills-list {
+                        justify-content: center;
+                    }
+                    
+                    .member-stats-grid {
+                        grid-template-columns: repeat(2, 1fr);
+                    }
+                }
+                
+                @media (max-width: 480px) {
+                    .member-stats-grid {
+                        grid-template-columns: 1fr;
+                    }
+                    
+                    .member-header img {
+                        width: 100px;
+                        height: 100px;
+                    }
+                }
+            `;
+            document.head.appendChild(style);
+        });
+
+        // Обработчик изменения размера окна
+        window.addEventListener('resize', function() {
+            initMobileNavigation();
+        });
+    </script>
+</body>
+</html>
